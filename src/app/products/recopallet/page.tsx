@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const faqItems = [
   {
     q: "RECO PALLETの原料は何ですか？",
-    a: "ヤシ殻50%＋バイオマス廃材（ウッドチップ）50%＋天然結合剤（サトウキビ・ヤシ抽出成分）5%で構成。農業廃棄物と廃材を再利用した環境配慮型パレットです。",
+    a: "主原料95%（ヤシ殻と、廃木材を粉砕したチップを半分ずつ）＋天然結合剤（サトウキビ・ヤシ抽出成分）5%で構成。農業廃棄物と廃材を再利用した環境配慮型パレットです。",
   },
   {
     q: "製造工程でCO₂は排出されますか？",
@@ -95,7 +95,7 @@ export default function RecopalletPage() {
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">RECO PALLET</h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl">
-                ヤシ殻50%＋バイオマス廃材（ウッドチップ）50%から製造した、森林破壊ゼロの環境配慮型物流パレット。
+                ヤシ殻と、廃木材を粉砕したチップを半分ずつ使って製造した、森林破壊ゼロの環境配慮型物流パレット。
                 製造工場は太陽光発電100%（オフサイト）使用で、製造時CO₂排出量は実質ほぼゼロです。
               </p>
             </MotionDiv>
@@ -145,7 +145,7 @@ export default function RecopalletPage() {
                   RECO PALLETの解決策
                 </h3>
                 <p className="text-muted-foreground leading-relaxed max-w-3xl">
-                  RECO PALLETは、農業廃棄物のヤシ殻とバイオマス廃材（ウッドチップ）を原料とし、製造のために新たに木を伐採しない環境配慮型パレットです。
+                  RECO PALLETは、農業廃棄物のヤシ殻と、廃木材を粉砕したチップを原料とし、製造のために新たに木を伐採しない環境配慮型パレットです。
                   天然結合剤（サトウキビ・ヤシ抽出成分）を5%使用し、200℃の高温プレスで成型。製造工場は太陽光発電100%（オフサイト）を使用しており、製造から廃棄まで環境負荷を最小化します。
                   使用後は日本国内でバイオマス発電燃料として再利用され、さらなるCO₂削減に貢献します。
                 </p>
@@ -200,7 +200,7 @@ export default function RecopalletPage() {
                           { label: "製品重量",    value: pi === 0 ? "15〜17kg" : "23kg",                     Icon: Weight },
                           { label: "動的負荷",    value: pi === 0 ? "1,000〜1,250kg" : "1,250kg",            Icon: Shield },
                           { label: "静的負荷",    value: pi === 0 ? "3,000kg" : "4,500kg",                   Icon: Shield },
-                          { label: "素材",        value: "ヤシ殻50%＋バイオマス廃材50%＋天然結合剤5%",       Icon: TreePine },
+                          { label: "素材",        value: "ヤシ殻と粉砕した廃木材（半分ずつ）95%＋天然結合剤5%",       Icon: TreePine },
                           { label: "耐水性",      value: "水洗い可",                                         Icon: Droplets },
                           { label: "対応温度",    value: "−50〜150℃",                                       Icon: Thermometer },
                           { label: "防虫処理",    value: "不要（ISPM15免除認証取得済）",                     Icon: CheckCircle },
@@ -312,7 +312,7 @@ export default function RecopalletPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
-                { icon: TreePine, title: "森林破壊ゼロ",           description: "農業廃棄物のヤシ殻とバイオマス廃材（ウッドチップ）を原料に使用。新たな木材の伐採なしで、森林資源を守ります。" },
+                { icon: TreePine, title: "森林破壊ゼロ",           description: "農業廃棄物のヤシ殻と、廃木材を粉砕したチップを原料に使用。新たな木材の伐採なしで、森林資源を守ります。" },
                 { icon: Leaf,     title: "製造時CO₂排出実質ゼロ", description: "製造工場は太陽光発電100%（オフサイト）で稼働。製造時のCO₂排出量は実質ほぼゼロで、ESGスコープ3カテゴリー1に対応します。" },
                 { icon: Shield,   title: "高い強度・耐久性",       description: "動的負荷1,250kg、静的負荷3〜4.5トンの高強度。過酷な物流現場にも対応します。" },
                 { icon: Droplets, title: "優れた耐水性・温度耐性", description: "水洗い可能で清掃が容易。−50〜150℃の圧倒的な環境対応力で、冷凍・冷蔵物流にも対応します。" },

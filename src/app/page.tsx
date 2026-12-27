@@ -156,7 +156,7 @@ export default function Home() {
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">RECO PALLET</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
-                    ベトナム産のヤシ殻とバイオマス廃材から製造した、森林破壊ゼロの環境配慮型物流パレット。高い強度と耐久性を備えながら、カーボンニュートラルに貢献します。
+                    ベトナム産のヤシ殻と、粉砕した廃木材から製造した、森林破壊ゼロの環境配慮型物流パレット。高い強度と耐久性を備えながら、カーボンニュートラルに貢献します。
                   </p>
                   <div className="grid grid-cols-3 gap-3 mb-5">
                     <div className="text-center p-2.5 bg-secondary/50 rounded-lg">
