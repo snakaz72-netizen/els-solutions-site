@@ -59,9 +59,10 @@ export async function POST(request: NextRequest) {
     }
 
     // メール通知送信
-    if (process.env.RESEND_API_KEY) {
+    if (!process.env.RESEND_API_KEY) throw new Error("RESEND_API_KEY is not set");
+    {
       const resend = new Resend(process.env.RESEND_API_KEY);
-      await resend.emails.send({
+      const { error: sendError } = await resend.emails.send({
         from: "ELSソリューションズ <noreply@els-solutions.co.jp>",
         to: "info@els-solutions.co.jp",
         replyTo: email,
@@ -81,6 +82,8 @@ export async function POST(request: NextRequest) {
           </table>
         `,
       });
+      // 送れなかったのに「受け付けました」と表示しないようにする
+      if (sendError) throw new Error(`Resend: ${sendError.message}`);
     }
 
     return NextResponse.json({
@@ -90,7 +93,7 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     console.error("Inquiry submission error:", error);
     return NextResponse.json(
-      { error: "送信中にエラーが発生しました。しばらく経ってから再度お試しください。" },
+      { error: "送信できませんでした。お手数ですが、お電話（047-301-9376）かメール（info@els-solutions.co.jp）でご連絡ください。" },
       { status: 500 }
     );
   }

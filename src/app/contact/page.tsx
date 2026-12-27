@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import { MotionDiv } from "@/components/MotionWrapper";
 
+const SEND_ERROR = "送信できませんでした。お手数ですが、お電話（047-301-9376）かメール（info@els-solutions.co.jp）でご連絡ください。";
 const SALES = "営業・ご提案";
 const inquiryTypes = ["資料請求", "お見積もり", "効果検証・サンプルの相談", "その他", SALES];
 
@@ -62,14 +63,15 @@ export default function ContactPage() {
 
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
-        throw new Error(data.error || "送信に失敗しました");
+        setError(data.error || SEND_ERROR);
+        return;
       }
 
       setSentAsSales(form.inquiryType === SALES);
       setIsSuccess(true);
       setForm(initialForm);
-    } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "送信に失敗しました");
+    } catch {
+      setError(SEND_ERROR);
     } finally {
       setIsPending(false);
     }
@@ -142,12 +144,6 @@ export default function ContactPage() {
                     <h3 className="text-lg font-bold text-foreground mb-6">
                       お問い合わせフォーム
                     </h3>
-
-                    {error && (
-                      <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-md text-sm text-red-600">
-                        {error}
-                      </div>
-                    )}
 
                     <form onSubmit={handleSubmit} className="space-y-6">
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -284,8 +280,9 @@ export default function ContactPage() {
                           <option value="">選択してください</option>
                           <option value="RECOPALLET">RECOPALLET（環境配慮型パレット）</option>
                           <option value="CONTINEWM">CONTINEWM（省エネシート）</option>
-                          <option value="both">両方</option>
-                          <option value="other">その他</option>
+                          <option value="CM Fiber Cassette">CM Fiber Cassette（冷却塔・チラー用の洗浄カセット）</option>
+                          <option value="複数の製品">複数の製品</option>
+                          <option value="その他">その他</option>
                         </select>
                       </div>
 
@@ -303,6 +300,12 @@ export default function ContactPage() {
                           className="w-full px-3 py-2 rounded-md border border-input bg-background text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring resize-none"
                         />
                       </div>
+
+                      {error && (
+                        <div role="alert" className="p-4 bg-red-50 border border-red-200 rounded-md text-sm text-red-600">
+                          {error}
+                        </div>
+                      )}
 
                       <button
                         type="submit"
