@@ -171,6 +171,15 @@ export default function RecopalletPage() {
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-600 mb-3">Specifications</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品仕様</h2>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 ">
+              <figure>
+                <a href="/images/slides/reco-p3.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/reco-p3.jpg" alt="RECO PALLETのシングルパレット・ダブルパレットと特長" width={1287} height={910} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-muted-foreground mt-2 text-center">シングル（輸出・床置き用、積み重ね可）とダブル（積載・保管用）</figcaption>
+              </figure>
+            </div>
 
             {/* 共通スペックテーブル */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
@@ -333,6 +342,15 @@ export default function RecopalletPage() {
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-200 mb-3">ESG Contribution</p>
               <h2 className="text-3xl md:text-4xl font-bold mb-4">ESGへの貢献</h2>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 ">
+              <figure>
+                <a href="/images/slides/reco-p4.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/reco-p4.jpg" alt="農業廃棄物からパレットを製造し、使用後はバイオマス燃料として再利用する循環の流れ" width={1287} height={910} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-emerald-100 mt-2 text-center">農業廃棄物の回収から製造・使用・再利用までの循環</figcaption>
+              </figure>
+            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[

@@ -190,6 +190,15 @@ export default function CmFiberCassettePage() {
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Overview</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品概要</h2>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 ">
+              <figure>
+                <a href="/images/slides/cmf-p4.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/cmf-p4.jpg" alt="CM Fiberの特性：親水性、スケール・サビの析出除去、藻類・細菌類への制菌効果" width={1600} height={900} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-muted-foreground mt-2 text-center">CM Fiberの3つの特性と、冷却塔の水を使った「CMFあり・なし」の比較実験</figcaption>
+              </figure>
+            </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start max-w-5xl mx-auto">
               <MotionDiv initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
@@ -327,6 +336,15 @@ export default function CmFiberCassettePage() {
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Installation</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">設置方法</h2>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 ">
+              <figure>
+                <a href="/images/slides/cmf-p11.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/cmf-p11.jpg" alt="CM Fiber Cassetteの設置目安量と取付方法" width={1600} height={900} loading="lazy" className="w-full h-auto" />
+                </a>
+                
+              </figure>
+            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <MotionDiv initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
@@ -385,6 +403,15 @@ export default function CmFiberCassettePage() {
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-2">メンテナンス</h2>
               <p className="text-muted-foreground">2〜3ヶ月に一度実施することで最大1年間ご利用いただけます。</p>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 ">
+              <figure>
+                <a href="/images/slides/cmf-p12.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/cmf-p12.jpg" alt="CM Fiber Cassetteのメンテナンス手順（取り出し・高圧洗浄・脱水）" width={1600} height={900} loading="lazy" className="w-full h-auto" />
+                </a>
+                
+              </figure>
+            </div>
 
             <MotionDiv
               className="grid grid-cols-1 md:grid-cols-3 gap-6"
@@ -425,6 +452,30 @@ export default function CmFiberCassettePage() {
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-200 mb-3">Case Studies</p>
               <h2 className="text-3xl md:text-4xl font-bold">導入事例</h2>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <figure>
+                <a href="/images/slides/cmf-p5.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/cmf-p5.jpg" alt="導入事例I プラスチック製品製造工場のBefore/After" width={1600} height={900} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例I：プラスチック製品製造工場</figcaption>
+              </figure><figure>
+                <a href="/images/slides/cmf-p6.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/cmf-p6.jpg" alt="導入事例II 自動車工場のBefore/After" width={1600} height={900} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例II：自動車工場</figcaption>
+              </figure><figure>
+                <a href="/images/slides/cmf-p7.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/cmf-p7.jpg" alt="導入事例III 機械製造工場のBefore/After" width={1600} height={900} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例III：機械製造工場</figcaption>
+              </figure><figure>
+                <a href="/images/slides/cmf-p8.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/cmf-p8.jpg" alt="導入事例IV 電子部品工場のBefore/Afterと水質データ" width={1600} height={900} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例IV：電子部品工場</figcaption>
+              </figure>
+            </div>
 
             <MotionDiv
               className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 max-w-6xl mx-auto"

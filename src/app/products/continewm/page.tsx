@@ -133,6 +133,20 @@ export default function ContinewmPage() {
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品メカニズム</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">CONTINEWMは5つのステップで省エネを実現します。</p>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <figure>
+                <a href="/images/slides/continewm-p4.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/continewm-p4.jpg" alt="課題：エアコン内部の静電気で空気が帯電し熱交換効率が低下する仕組み" width={1600} height={1108} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-muted-foreground mt-2 text-center">課題：ファンの回転で空気がプラスに帯電し、熱交換効率が低下</figcaption>
+              </figure><figure>
+                <a href="/images/slides/continewm-p5.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/continewm-p5.jpg" alt="解決：CONTINEWMが空気の帯電をキャンセルし熱交換効率を回復する仕組み" width={1600} height={1108} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-muted-foreground mt-2 text-center">解決：CONTINEWMが帯電を打ち消し、本来の効率を取り戻す</figcaption>
+              </figure>
+            </div>
 
             <div className="max-w-3xl mx-auto space-y-4">
               {[
@@ -219,6 +233,15 @@ export default function ContinewmPage() {
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Side Effects</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">副次効果</h2>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 ">
+              <figure>
+                <a href="/images/slides/continewm-p7.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/continewm-p7.jpg" alt="副次効果：埃の付着軽減とニオイの軽減、浮遊粉塵約28%減少の事例" width={1600} height={1108} loading="lazy" className="w-full h-auto" />
+                </a>
+                <figcaption className="text-xs text-muted-foreground mt-2 text-center">画像をクリックすると拡大して見られます</figcaption>
+              </figure>
+            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               <MotionDiv initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
@@ -260,6 +283,15 @@ export default function ContinewmPage() {
                 あらゆるタイプのエアコンに取付け可能です。フィルターのサイズに合わせてカットできます。
               </p>
             </MotionDiv>
+            {/* 資料より */}
+            <div className="max-w-5xl mx-auto mb-12 ">
+              <figure>
+                <a href="/images/slides/continewm-p9.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
+                  <img src="/images/slides/continewm-p9.jpg" alt="CONTINEWMを取り付けられるエアコンのタイプ一覧" width={1600} height={1108} loading="lazy" className="w-full h-auto" />
+                </a>
+                
+              </figure>
+            </div>
 
             <div className="grid grid-cols-2 md:grid-cols-3 gap-6 max-w-3xl mx-auto">
               {[
