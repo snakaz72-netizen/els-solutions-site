@@ -105,8 +105,8 @@ export default function ContinewmPage() {
         <section className="relative py-24 md:py-32 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-background to-blue-50/30" />
           <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-blue-100/50 blur-3xl" />
-          <div className="container relative z-10">
-            <MotionDiv className="max-w-3xl" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+          <div className="container relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="flex flex-wrap items-center gap-2 mb-6">
                 <span className="inline-block px-4 py-1.5 rounded-full bg-blue-100 text-blue-700 text-sm font-medium">空調省エネシート</span>
                 <span className="inline-block px-4 py-1.5 rounded-full bg-blue-600 text-white text-sm font-semibold">ESG スコープ2 対応</span>
@@ -116,6 +116,11 @@ export default function ContinewmPage() {
                 特殊天然鉱物を練り込んだ空調省エネシートをエアコンのフィルターに乗せるだけで、
                 静電気を抑制し消費電力を削減。日米で特許を取得した革新的な省エネソリューションです。
               </p>
+            </MotionDiv>
+            <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 }}>
+              <div className="rounded-2xl bg-white p-3 shadow-xl">
+                <img src="/images/continewm-install-ceiling.jpg" alt="天井のエアコンのフィルターの上にCONTINEWMを置いている様子" width={747} height={471} className="w-full h-auto rounded-xl" />
+              </div>
             </MotionDiv>
           </div>
         </section>

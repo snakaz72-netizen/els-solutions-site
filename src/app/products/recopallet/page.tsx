@@ -87,8 +87,8 @@ export default function RecopalletPage() {
         <section className="relative py-24 md:py-32 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-emerald-50 via-background to-emerald-50/30" />
           <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-emerald-100/50 blur-3xl" />
-          <div className="container relative z-10">
-            <MotionDiv className="max-w-3xl" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+          <div className="container relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="flex flex-wrap items-center gap-2 mb-6">
                 <span className="inline-block px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-700 text-sm font-medium">環境配慮型パレット</span>
                 <span className="inline-block px-4 py-1.5 rounded-full bg-emerald-600 text-white text-sm font-semibold">ESG スコープ3 対応</span>
@@ -98,6 +98,11 @@ export default function RecopalletPage() {
                 ヤシ殻50%＋バイオマス廃材（ウッドチップ）50%から製造した、森林破壊ゼロの環境配慮型物流パレット。
                 製造工場は太陽光発電100%（オフサイト）使用で、製造時CO₂排出量は実質ほぼゼロです。
               </p>
+            </MotionDiv>
+            <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 }}>
+              <div className="rounded-2xl bg-white p-3 shadow-xl">
+                <img src="/images/recopallet.jpg" alt="RECO PALLET（ヤシ殻バイオマスパレット）" width={1226} height={767} className="w-full h-auto rounded-xl" />
+              </div>
             </MotionDiv>
           </div>
         </section>

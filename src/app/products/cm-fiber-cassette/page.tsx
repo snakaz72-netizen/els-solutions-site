@@ -151,8 +151,8 @@ export default function CmFiberCassettePage() {
         <section className="relative py-24 md:py-32 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-teal-50 via-background to-teal-50/30" />
           <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-teal-100/50 blur-3xl" />
-          <div className="container relative z-10">
-            <MotionDiv className="max-w-3xl" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+          <div className="container relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="flex flex-wrap items-center gap-2 mb-6">
                 {["ノンケミカル", "動力源不要", "日本製", "再利用可能"].map((badge) => (
                   <span key={badge} className="inline-block px-3 py-1.5 rounded-full bg-teal-100 text-teal-700 text-sm font-medium">
@@ -174,6 +174,11 @@ export default function CmFiberCassettePage() {
               >
                 お問い合わせ <ArrowRight className="ml-2 w-4 h-4" />
               </Link>
+            </MotionDiv>
+            <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 }}>
+              <div className="rounded-2xl bg-white p-3 shadow-xl">
+                <img src="/images/cm-fiber-cassette.jpg" alt="CM Fiber Cassette（箱型・マット型）" width={1233} height={670} className="w-full h-auto rounded-xl" />
+              </div>
             </MotionDiv>
           </div>
         </section>

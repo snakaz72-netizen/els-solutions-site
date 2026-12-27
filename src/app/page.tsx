@@ -9,11 +9,8 @@ export const metadata: Metadata = {
 import {
   ArrowRight,
   Leaf,
-  Zap,
   Globe,
   Shield,
-  TreePine,
-  Layers,
 } from "lucide-react";
 import { MotionDiv } from "@/components/MotionWrapper";
 
@@ -149,12 +146,8 @@ export default function Home() {
             {/* RECOPALLET */}
             <MotionDiv variants={fadeInUp}>
               <div className="overflow-hidden border border-border/50 shadow-lg hover:shadow-xl transition-all h-full rounded-lg flex flex-col">
-                <div className="h-44 bg-gradient-to-br from-emerald-50 to-emerald-100 flex items-center justify-center relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/10 to-transparent" />
-                  <div className="flex flex-col items-center gap-2">
-                    <TreePine className="w-14 h-14 text-emerald-600/40" />
-                    <span className="text-xs font-medium tracking-wider uppercase text-emerald-600/60">Eco-Friendly Pallet</span>
-                  </div>
+                <div className="h-44 bg-gradient-to-br from-slate-50 to-emerald-50 flex items-center justify-center p-4">
+                  <img src="/images/recopallet.jpg" alt="RECO PALLET" width={1226} height={767} className="max-h-full w-auto object-contain rounded-md" />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2 mb-3">
@@ -163,7 +156,7 @@ export default function Home() {
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">RECO PALLET</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
-                    ベトナム産のココナツヤシ殻を100%使用した、森林破壊ゼロの環境配慮型物流パレット。高い強度と耐久性を備えながら、カーボンニュートラルに貢献します。
+                    ベトナム産のヤシ殻とバイオマス廃材から製造した、森林破壊ゼロの環境配慮型物流パレット。高い強度と耐久性を備えながら、カーボンニュートラルに貢献します。
                   </p>
                   <div className="grid grid-cols-3 gap-3 mb-5">
                     <div className="text-center p-2.5 bg-secondary/50 rounded-lg">
@@ -189,12 +182,8 @@ export default function Home() {
             {/* CONTINEWM */}
             <MotionDiv variants={fadeInUp}>
               <div className="overflow-hidden border border-border/50 shadow-lg hover:shadow-xl transition-all h-full rounded-lg flex flex-col">
-                <div className="h-44 bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-transparent" />
-                  <div className="flex flex-col items-center gap-2">
-                    <Zap className="w-14 h-14 text-blue-600/40" />
-                    <span className="text-xs font-medium tracking-wider uppercase text-blue-600/60">Energy Saving Filter</span>
-                  </div>
+                <div className="h-44 bg-gradient-to-br from-slate-50 to-blue-50 flex items-center justify-center p-4">
+                  <img src="/images/continewm.jpg" alt="CONTINEWM" width={1014} height={960} className="max-h-full w-auto object-contain rounded-md" />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2 mb-3">
@@ -229,26 +218,22 @@ export default function Home() {
             {/* CM Fiber Cassette */}
             <MotionDiv variants={fadeInUp}>
               <div className="overflow-hidden border border-border/50 shadow-lg hover:shadow-xl transition-all h-full rounded-lg flex flex-col">
-                <div className="h-44 bg-gradient-to-br from-teal-50 to-teal-100 flex items-center justify-center relative overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-br from-teal-500/10 to-transparent" />
-                  <div className="flex flex-col items-center gap-2">
-                    <Layers className="w-14 h-14 text-teal-600/40" />
-                    <span className="text-xs font-medium tracking-wider uppercase text-teal-600/60">Air Quality Solution</span>
-                  </div>
+                <div className="h-44 bg-gradient-to-br from-slate-50 to-teal-50 flex items-center justify-center p-4">
+                  <img src="/images/cm-fiber-cassette.jpg" alt="CM Fiber Cassette" width={1233} height={670} className="max-h-full w-auto object-contain rounded-md" />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="px-2.5 py-1 rounded-full bg-teal-100 text-teal-700 text-xs font-medium">空気質改善</span>
-                    <span className="px-2.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-600 text-xs font-medium">環境負荷軽減</span>
+                    <span className="px-2.5 py-1 rounded-full bg-teal-100 text-teal-700 text-xs font-medium">冷水チラー用</span>
+                    <span className="px-2.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-600 text-xs font-medium">ノンケミカル</span>
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">CM Fiber Cassette</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
-                    天然素材由来の特殊繊維フィルターで、エアコン内部の汚れを効果的に除去。空気質の改善と機器の効率維持を同時に実現する、メンテナンスフリーのソリューション。
+                    冷水チラーや冷却塔の循環水に置くだけで、スケール・藻類・細菌類をノンケミカルで除去。動力源不要・工事不要で、設備の冷却能力維持と清掃負担の軽減に貢献します。
                   </p>
                   <div className="grid grid-cols-2 gap-3 mb-5">
                     <div className="text-center p-2.5 bg-secondary/50 rounded-lg">
-                      <p className="text-base font-bold text-foreground">天然素材</p>
-                      <p className="text-xs text-muted-foreground">100%使用</p>
+                      <p className="text-base font-bold text-foreground">薬剤不要</p>
+                      <p className="text-xs text-muted-foreground">ノンケミカル</p>
                     </div>
                     <div className="text-center p-2.5 bg-secondary/50 rounded-lg">
                       <p className="text-base font-bold text-foreground">工事不要</p>
