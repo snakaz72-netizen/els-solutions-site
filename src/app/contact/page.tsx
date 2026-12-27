@@ -6,7 +6,11 @@ import {
 } from "lucide-react";
 import { MotionDiv } from "@/components/MotionWrapper";
 
+const SALES = "営業・ご提案";
+const inquiryTypes = ["資料請求", "お見積もり", "効果検証・サンプルの相談", "その他", SALES];
+
 interface FormData {
+  inquiryType: string;
   companyName: string;
   department: string;
   position: string;
@@ -19,6 +23,7 @@ interface FormData {
 }
 
 const initialForm: FormData = {
+  inquiryType: "",
   companyName: "",
   department: "",
   position: "",
@@ -34,6 +39,7 @@ export default function ContactPage() {
   const [form, setForm] = useState<FormData>(initialForm);
   const [isPending, setIsPending] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [sentAsSales, setSentAsSales] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const handleChange = (
@@ -59,6 +65,7 @@ export default function ContactPage() {
         throw new Error(data.error || "送信に失敗しました");
       }
 
+      setSentAsSales(form.inquiryType === SALES);
       setIsSuccess(true);
       setForm(initialForm);
     } catch (err: unknown) {
@@ -118,7 +125,9 @@ export default function ContactPage() {
                   <p className="text-muted-foreground leading-relaxed mb-8">
                     お問い合わせいただきありがとうございます。
                     <br />
-                    内容を確認の上、担当者より2営業日以内にご連絡いたします。
+                    {sentAsSales
+                      ? "営業・ご提案のご連絡には、返信を差し上げておりません。ご了承ください。"
+                      : "内容を確認の上、担当者より2営業日以内にご連絡いたします。"}
                   </p>
                   <button
                     onClick={() => setIsSuccess(false)}
@@ -238,6 +247,28 @@ export default function ContactPage() {
                             className="w-full h-10 px-3 rounded-md border border-input bg-background text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
                           />
                         </div>
+                      </div>
+
+                      <div>
+                        <label htmlFor="inquiryType" className="block text-sm font-medium text-foreground mb-2">
+                          お問い合わせ種別 <span className="text-red-500">*</span>
+                        </label>
+                        <select
+                          id="inquiryType"
+                          name="inquiryType"
+                          value={form.inquiryType}
+                          onChange={handleChange}
+                          required
+                          className="w-full h-10 px-3 rounded-md border border-input bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+                        >
+                          <option value="">選択してください</option>
+                          {inquiryTypes.map((t) => (
+                            <option key={t} value={t}>{t}</option>
+                          ))}
+                        </select>
+                        <p className="text-xs text-muted-foreground mt-2">
+                          営業・売り込みのご連絡には、返信を差し上げておりません。
+                        </p>
                       </div>
 
                       <div>
