@@ -252,7 +252,7 @@ export default function ContactPage() {
                         >
                           <option value="">選択してください</option>
                           <option value="RECOPALLET">RECOPALLET（環境配慮型パレット）</option>
-                          <option value="CONTINEWM">CONTINEWM（省エネフィルター）</option>
+                          <option value="CONTINEWM">CONTINEWM（省エネシート）</option>
                           <option value="both">両方</option>
                           <option value="other">その他</option>
                         </select>

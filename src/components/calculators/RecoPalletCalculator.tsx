@@ -88,7 +88,7 @@ export default function RecoPalletCalculator() {
       </div>
 
       <p className="text-xs text-muted-foreground text-center leading-relaxed">
-        ※ 計算式：(3.12×16 − 0.013×17)×枚数÷1,000（t-CO₂）。木製パレット製造排出量との差分。<br/>
+        ※ 計算式：(3.12×16 − 0.013×17)×枚数÷1,000（t-CO₂）。プラスチックパレット焼却時との差分。<br/>
         <span className="text-emerald-700 font-medium">製造工程は太陽光発電100%使用のため、製造時CO₂排出量は実質ほぼゼロです。</span>
       </p>
     </div>

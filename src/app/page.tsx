@@ -187,12 +187,12 @@ export default function Home() {
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">省エネフィルター</span>
+                    <span className="px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">省エネシート</span>
                     <span className="px-2.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-medium">ESG スコープ2</span>
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">CONTINEWM</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
-                    特殊天然鉱物を練り込んだフィルターをエアコンに設置するだけで、静電気を除去し消費電力を削減。工事不要で即効性のある省エネソリューション。
+                    特殊天然鉱物を練り込んだシートをエアコンに設置するだけで、静電気を除去し消費電力を削減。工事不要で即効性のある省エネソリューション。
                   </p>
                   <div className="grid grid-cols-3 gap-3 mb-5">
                     <div className="text-center p-2.5 bg-secondary/50 rounded-lg">
