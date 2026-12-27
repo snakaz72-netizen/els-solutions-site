@@ -7,8 +7,8 @@ import {
 import { MotionDiv } from "@/components/MotionWrapper";
 
 export const metadata: Metadata = {
-  title: "CM Fiber Cassette｜冷水チラー用ノンケミカル洗浄カセット｜ELSソリューションズ",
-  description: "冷水チラー設備・冷却塔の循環水に置くだけ。スケール・藻類・細菌類をノンケミカルで除去。動力源不要・再利用可能。日本製・特許取得済み。",
+  title: "薬剤を使わない冷却塔・チラーのスケール対策「CM Fiber Cassette」",
+  description: "冷水チラーや冷却塔の循環水に置くだけの洗浄カセット。スケール・藻類・細菌類の対策を薬剤なしで行え、工場の環境対策にも役立ちます。動力源不要、洗って再利用可能。日本製・特許取得済み。",
   alternates: { canonical: "https://els-solutions.co.jp/products/cm-fiber-cassette" },
   openGraph: {
     title: "CM Fiber Cassette｜冷水チラー用ノンケミカル洗浄カセット",
@@ -49,6 +49,10 @@ const faqItems = [
   {
     q: "どこで購入できますか？",
     a: "ELSソリューションズが販売代理店として取り扱っています。お問い合わせフォームまたはお電話にてご連絡ください。",
+  },
+  {
+    q: "CM Fiber Cassetteは環境対策になりますか？",
+    a: "はい。化学薬剤を使わずに冷却水の汚れを抑えるため、薬剤の使用を減らしたい工場の環境対策に役立ちます。電気も使わず、洗って繰り返し使えます。スケールの付着を抑えることは、チラーや冷却塔の冷却能力の維持にもつながります。",
   },
 ];
 
@@ -166,7 +170,7 @@ export default function CmFiberCassettePage() {
               <p className="text-lg font-semibold text-teal-700 mb-4">冷水チラー設備用ノンケミカル洗浄カセット</p>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl mb-8">
                 循環水に置くだけ。スケール・藻類・細菌類をノンケミカルで除去。
-                電気工事不要、薬剤不要のシンプルな水質管理ソリューションです。
+                電気工事も薬剤もいらない、環境に配慮した水質管理の方法です。
               </p>
               <Link
                 href="/contact"
@@ -247,7 +251,7 @@ export default function CmFiberCassettePage() {
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Features</p>
-              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">4つの特長</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">環境負荷を抑える4つの特長</h2>
             </MotionDiv>
 
             <MotionDiv

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "プライバシーポリシー｜ELSソリューションズ株式会社",
+  title: "プライバシーポリシー",
   description: "ELSソリューションズ株式会社のプライバシーポリシー。個人情報の取扱い・Cookie使用に関するポリシーを定めています。",
 };
 

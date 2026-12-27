@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <img src="/logo-white.svg" alt="ELS Solutions — ESG & Sustainability" width={823} height={278} className="h-14 w-auto mb-6" />
             <p className="text-sm text-background/70 leading-relaxed">
-              ESGやサスティナビリティに貢献するソリューションを通じて、持続可能な社会の実現に取り組んでいます。
+              ESGやサステナビリティに貢献するソリューションを通じて、持続可能な社会の実現に取り組んでいます。
             </p>
           </div>
 
@@ -26,6 +26,18 @@ export default function Footer() {
               </Link>
               <Link href="/products/continewm" className="text-sm text-background/60 hover:text-background transition-colors no-underline">
                 CONTINEWM
+              </Link>
+              <Link href="/products/cm-fiber-cassette" className="text-sm text-background/60 hover:text-background transition-colors no-underline">
+                CM Fiber Cassette
+              </Link>
+              <Link href="/guides/scope3-logistics" className="text-sm text-background/60 hover:text-background transition-colors no-underline">
+                スコープ3を物流で減らすには
+              </Link>
+              <Link href="/guides/scope2-air-conditioning" className="text-sm text-background/60 hover:text-background transition-colors no-underline">
+                スコープ2を空調で減らすには
+              </Link>
+              <Link href="/faq" className="text-sm text-background/60 hover:text-background transition-colors no-underline">
+                よくある質問
               </Link>
               <Link href="/about" className="text-sm text-background/60 hover:text-background transition-colors no-underline">
                 会社概要

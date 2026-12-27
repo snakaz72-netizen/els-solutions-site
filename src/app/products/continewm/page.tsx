@@ -8,8 +8,8 @@ import { MotionDiv } from "@/components/MotionWrapper";
 import ContinewmCalculator from "@/components/calculators/ContinewmCalculator";
 
 export const metadata: Metadata = {
-  title: "CONTINEWM（コンティニューム）｜空調省エネシート｜ELSソリューションズ",
-  description: "エアコンのフィルターに置くだけで消費電力を削減。ESGスコープ2対応。日本・米国特許取得。国内約8,000箇所以上に導入実績。",
+  title: "空調の省エネ・脱炭素シート「CONTINEWM」｜工事不要でスコープ2を削減",
+  description: "エアコンのフィルターに置くだけの省エネシートCONTINEWM（コンティニューム）。空調の消費電力とCO₂を抑え、オフィスや工場の脱炭素を工事なしで始められます。日米特許取得、国内約8,000箇所以上に導入。",
   alternates: { canonical: "https://els-solutions.co.jp/products/continewm" },
   openGraph: {
     title: "CONTINEWM｜空調省エネシート｜工事不要・日米特許取得",
@@ -41,7 +41,7 @@ const faqItems = [
   },
   {
     q: "どのくらいの期間使えますか？",
-    a: "半永久的に使用可能です。電気や動力を使わない受動的な製品のため消耗しません。",
+    a: "静電気を抑える性質は、練り込んだ特殊天然鉱物によるもので、半永久的に続きます。ただし、シートの樹脂は少しずつ劣化するため、屋内での使用は約10年が目安です。電気や動力は使いません。",
   },
   {
     q: "省エネ以外の効果はありますか？",
@@ -50,6 +50,14 @@ const faqItems = [
   {
     q: "導入実績はありますか？",
     a: "国内約8,000箇所以上に導入済み（2025年8月現在）。NTT東日本・デンソー・コカ・コーラボトラーズジャパン等の上場企業を含む多数の企業で採用されています。",
+  },
+  {
+    q: "オフィスの脱炭素に、CONTINEWMはどう役立ちますか？",
+    a: "オフィスで多くの電力を使う空調の消費電力を抑え、電気の使用に伴うCO₂排出（スコープ2）を減らします。エアコンのフィルター部分に置くだけで工事がいらないため、賃貸オフィスやテナントでも検討しやすい省エネ対策です。",
+  },
+  {
+    q: "空調設備を更新しなくても省エネできますか？",
+    a: "はい。CONTINEWMは今お使いのエアコンに設置するシートなので、機器を入れ替えずに省エネを始められます。設備を更新するまでの間の対策としても使えます。削減の目安は空調電力の約10%で、設置環境によって変わります。",
   },
 ];
 
@@ -114,7 +122,7 @@ export default function ContinewmPage() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">CONTINEWM</h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl">
                 特殊天然鉱物を練り込んだ空調省エネシートをエアコンのフィルターに乗せるだけで、
-                静電気を抑制し消費電力を削減。日米で特許を取得した革新的な省エネソリューションです。
+                静電気を抑制し消費電力を削減。日米で特許を取得した、工事なしで始められる空調の脱炭素対策です。
               </p>
             </MotionDiv>
             <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.15 }}>
@@ -350,7 +358,7 @@ export default function ContinewmPage() {
           <div className="container max-w-4xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Calculator</p>
-              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">省エネ効果を計算する</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">省エネ・CO₂削減効果を計算する</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 エアコン台数や電力使用量を入力して、年間節電額・CO₂削減量をシミュレーションできます。
               </p>
@@ -396,7 +404,8 @@ export default function ContinewmPage() {
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">CONTINEWMの導入をご検討ください</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
                 製品の詳細や価格、導入に関するご相談など、お気軽にお問い合わせください。
-                認定販売員が的確なご提案とサポートを提供いたします。
+                認定販売員が的確なご提案とサポートを提供いたします。<br />
+                <Link href="/guides/scope2-air-conditioning" className="text-primary underline">スコープ2を空調で減らす方法はこちら</Link>
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-blue-50 text-blue-700 border border-blue-600 px-10 h-12 text-base font-semibold rounded-md no-underline">

@@ -8,8 +8,8 @@ import { MotionDiv } from "@/components/MotionWrapper";
 import RecoPalletCalculator from "@/components/calculators/RecoPalletCalculator";
 
 export const metadata: Metadata = {
-  title: "RECO PALLET｜ヤシ殻×バイオマス廃材製エコパレット｜ELSソリューションズ",
-  description: "農業廃棄物のヤシ殻50%＋ウッド廃材50%から製造。ESGスコープ3カテゴリー1対応。製造工程は太陽光発電100%使用。ISPM15免除認証取得済み。",
+  title: "環境配慮型パレット「RECO PALLET」｜ヤシ殻と廃木材のバイオマスパレット",
+  description: "ヤシ殻と廃木材から作るサステナブルなエコパレット。新たに木を伐採せず、製造は太陽光発電100%。スコープ3の削減やグリーン調達、脱炭素に取り組む企業の物流資材に。ISPM15免除認証取得済み。",
   alternates: { canonical: "https://els-solutions.co.jp/products/recopallet" },
   openGraph: {
     title: "RECO PALLET｜ヤシ殻×バイオマス廃材製エコパレット",
@@ -45,11 +45,19 @@ const faqItems = [
   },
   {
     q: "保管時のスペースはどのくらい削減できますか？",
-    a: "ネスティング（積み重ね）設計により、通常パレット比で最大約70%の保管スペース削減が可能です。",
+    a: "シングルパレットは重ねて収納できるネスティング設計のため、保管時の体積を通常のパレットより最大約70%減らせます。",
   },
   {
     q: "サンプルや試用は可能ですか？",
     a: "サンプルのご提供・詳細なお見積もりについてはお問い合わせください。",
+  },
+  {
+    q: "RECO PALLETに替えると、新しい設備への投資は必要ですか？",
+    a: "基本的に必要ありません。パレットはもともと買い替えが必要な物流資材なので、次に買うパレットをRECO PALLETに替えるだけで、ESGや脱炭素の取り組みを始められます。自動倉庫や搬送ラインで使う場合は、寸法と耐荷重の事前確認をおすすめします。",
+  },
+  {
+    q: "グリーン調達やSDGsの取り組みに使えますか？",
+    a: "はい。農業廃棄物と廃木材を原料にし、使用後は燃料として再利用できるため、環境に配慮した物流資材としてご検討いただけます。SDGsでは目標12「つくる責任 つかう責任」と目標15「陸の豊かさも守ろう」に関係します。",
   },
 ];
 
@@ -95,7 +103,7 @@ export default function RecopalletPage() {
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">RECO PALLET</h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl">
-                ヤシ殻と、廃木材を粉砕したチップを半分ずつ使って製造した、森林破壊ゼロの環境配慮型物流パレット。
+                ヤシ殻と、廃木材を粉砕したチップを半分ずつ使って製造した、森林破壊ゼロのサステナブルなエコパレット。
                 製造工場は太陽光発電100%（オフサイト）使用で、製造時CO₂排出量は実質ほぼゼロです。
               </p>
             </MotionDiv>
@@ -171,16 +179,6 @@ export default function RecopalletPage() {
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-600 mb-3">Specifications</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品仕様</h2>
             </MotionDiv>
-            {/* 資料より */}
-            <div className="max-w-5xl mx-auto mb-12 ">
-              <figure>
-                <a href="/images/slides/reco-p3.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
-                  <img src="/images/slides/reco-p3.jpg" alt="RECO PALLETのシングルパレット・ダブルパレットと特長" width={1287} height={910} loading="lazy" className="w-full h-auto" />
-                </a>
-                <figcaption className="text-xs text-muted-foreground mt-2 text-center">シングル（輸出・床置き用、積み重ね可）とダブル（積載・保管用）</figcaption>
-              </figure>
-            </div>
-
             {/* 共通スペックテーブル */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
               {[
@@ -340,7 +338,7 @@ export default function RecopalletPage() {
           <div className="container relative z-10">
             <MotionDiv className="text-center mb-16" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
               <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-200 mb-3">ESG Contribution</p>
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">ESGへの貢献</h2>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">ESG・SDGs・脱炭素への貢献</h2>
             </MotionDiv>
             {/* 資料より */}
             <div className="max-w-5xl mx-auto mb-12 ">
@@ -411,7 +409,8 @@ export default function RecopalletPage() {
             <MotionDiv initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">RECO PALLETの導入をご検討ください</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
-                製品の詳細や価格、導入に関するご相談など、お気軽にお問い合わせください。
+                製品の詳細や価格、グリーン調達のご相談など、お気軽にお問い合わせください。<br />
+                <Link href="/guides/scope3-logistics" className="text-emerald-700 underline">スコープ3を物流で減らす方法はこちら</Link>
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-600 px-10 h-12 text-base font-semibold rounded-md no-underline">

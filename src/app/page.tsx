@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "ELSソリューションズ | ESG・省エネ製品で企業のサステナビリティを支援",
+  title: { absolute: "ELSソリューションズ | ESG・脱炭素・省エネ製品で企業のサステナビリティを支援" },
   description: "RECO PALLET・CONTINEWM・CM Fiber Cassetteで企業のESG経営とCO₂削減を支援。工事不要の省エネソリューション。導入実績8,000箇所以上。",
   alternates: { canonical: "https://els-solutions.co.jp/" },
 };
@@ -52,7 +52,7 @@ export default function Home() {
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-10 max-w-2xl">
               ELSソリューションズは、環境・社会・ガバナンスに配慮した革新的な製品を通じて、
-              企業のESG経営とサスティナビリティの実現を支援します。
+              企業のESG経営、脱炭素、サステナビリティの実現を支援します。
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
@@ -132,7 +132,7 @@ export default function Home() {
             <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Products</p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">主要プロダクト</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              環境に配慮しながら、ビジネスの効率化とコスト削減を実現する3つの革新的な製品をご紹介します。
+              物流、空調、冷却設備。今ある現場で始められる、環境配慮型の3つの製品をご紹介します。
             </p>
           </MotionDiv>
 
@@ -303,6 +303,25 @@ export default function Home() {
               </MotionDiv>
             ))}
           </MotionDiv>
+        </div>
+      </section>
+
+      {/* 解説ページへの案内 */}
+      <section className="py-24 bg-white">
+        <div className="container max-w-5xl">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-10 text-center">脱炭素を、どこから始めるか</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {[
+              { href: "/guides/scope3-logistics", title: "スコープ3を物流で減らすには", text: "購入している物流資材に注目し、パレットの調達から見直す方法を解説します。" },
+              { href: "/guides/scope2-air-conditioning", title: "スコープ2を空調で減らすには", text: "オフィスや工場の電力使用量を、設備を入れ替えずに抑える方法を解説します。" },
+            ].map((g) => (
+              <Link key={g.href} href={g.href} className="block rounded-xl border border-border/50 p-8 hover:shadow-md transition-shadow no-underline">
+                <h3 className="text-xl font-bold text-foreground mb-3">{g.title}</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-4">{g.text}</p>
+                <span className="inline-flex items-center text-sm font-semibold text-primary">読む <ArrowRight className="ml-1 w-4 h-4" /></span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
