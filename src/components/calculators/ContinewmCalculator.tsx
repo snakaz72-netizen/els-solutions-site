@@ -102,12 +102,12 @@ export default function ContinewmCalculator() {
             節電率：<span className="text-blue-600">{savingRate}</span>%
           </label>
           <input
-            type="range" min={1} max={30} value={savingRate}
+            type="range" min={1} max={15} value={savingRate}
             onChange={(e) => setSavingRate(Number(e.target.value))}
             className="w-full accent-blue-600 cursor-pointer"
           />
           <div className="flex justify-between text-xs text-muted-foreground mt-1">
-            <span>1%</span><span>30%</span>
+            <span>1%</span><span>15%</span>
           </div>
         </div>
 
