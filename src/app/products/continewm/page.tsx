@@ -8,7 +8,7 @@ import { MotionDiv } from "@/components/MotionWrapper";
 import ContinewmCalculator from "@/components/calculators/ContinewmCalculator";
 
 export const metadata: Metadata = {
-  title: "空調の省エネ・脱炭素シート「CONTINEWM」｜工事不要でスコープ2を削減",
+  title: "CONTINEWM（コンティニューム）｜工事不要の空調省エネ・脱炭素シート",
   description: "エアコンのフィルターに置くだけの省エネシートCONTINEWM（コンティニューム）。空調の消費電力とCO₂を抑え、オフィスや工場の脱炭素を工事なしで始められます。日米特許取得、国内約8,000箇所以上に導入。",
   alternates: { canonical: "https://els-solutions.co.jp/products/continewm" },
   openGraph: {
@@ -119,7 +119,10 @@ export default function ContinewmPage() {
                 <span className="inline-block px-4 py-1.5 rounded-full bg-blue-100 text-blue-700 text-sm font-medium">空調省エネシート</span>
                 <span className="inline-block px-4 py-1.5 rounded-full bg-blue-600 text-white text-sm font-semibold">ESG スコープ2 対応</span>
               </div>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">CONTINEWM</h1>
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
+                CONTINEWM
+                <span className="block text-lg md:text-xl font-medium text-muted-foreground mt-2">コンティニューム</span>
+              </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl">
                 特殊天然鉱物を練り込んだ空調省エネシートをエアコンのフィルターに乗せるだけで、
                 静電気を抑制し消費電力を削減。日米で特許を取得した、工事なしで始められる空調の脱炭素対策です。
