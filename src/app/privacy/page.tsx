@@ -52,7 +52,7 @@ export default function PrivacyPage() {
         <div className="absolute inset-0 bg-gradient-to-br from-secondary/60 via-background to-background" />
         <div className="container relative z-10">
           <div className="max-w-2xl">
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-4">Legal</p>
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-4">Legal</p>
             <h1 className="text-4xl md:text-5xl font-bold text-foreground leading-tight">
               プライバシーポリシー
             </h1>
@@ -99,7 +99,7 @@ export default function PrivacyPage() {
                     E-mail：{" "}
                     <a
                       href="mailto:info@els-solutions.co.jp"
-                      className="text-primary hover:underline"
+                      className="text-brand-600 hover:underline"
                     >
                       info@els-solutions.co.jp
                     </a>
@@ -115,7 +115,7 @@ export default function PrivacyPage() {
               </p>
               <Link
                 href="/"
-                className="text-sm text-primary hover:underline no-underline"
+                className="text-sm text-brand-600 hover:underline no-underline"
               >
                 ← トップページに戻る
               </Link>

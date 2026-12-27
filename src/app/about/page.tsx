@@ -78,7 +78,7 @@ export default function AboutPage() {
         <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-primary/5 blur-3xl" />
         <div className="container relative z-10">
           <MotionDiv className="max-w-2xl" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-6">About Us</p>
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-6">About Us</p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-4">
               会社概要
             </h1>
@@ -99,7 +99,7 @@ export default function AboutPage() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Message</p>
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Message</p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">代表メッセージ</h2>
           </MotionDiv>
 
@@ -116,7 +116,7 @@ export default function AboutPage() {
                     key={i}
                     className={`leading-relaxed text-foreground/80 ${
                       i === messageParagraphs.length - 1
-                        ? "text-lg font-semibold text-primary"
+                        ? "text-lg font-semibold text-brand-600"
                         : "text-base"
                     }`}
                   >
@@ -126,7 +126,7 @@ export default function AboutPage() {
               </div>
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                  <User className="w-6 h-6 text-primary" />
+                  <User className="w-6 h-6 text-brand-600" />
                 </div>
                 <div>
                   <p className="text-xs text-muted-foreground tracking-wider uppercase mb-0.5">Representative Director</p>
@@ -148,7 +148,7 @@ export default function AboutPage() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Company Information</p>
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Company Information</p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">会社情報</h2>
           </MotionDiv>
 
@@ -166,13 +166,13 @@ export default function AboutPage() {
                     <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-secondary/30"}>
                       <td className="px-6 py-4 w-2/5 md:w-1/3">
                         <div className="flex items-center gap-3">
-                          <row.Icon className="w-4 h-4 text-primary shrink-0" />
+                          <row.Icon className="w-4 h-4 text-brand-600 shrink-0" />
                           <span className="text-sm font-semibold text-foreground">{row.label}</span>
                         </div>
                       </td>
                       <td className="px-6 py-4 text-sm text-muted-foreground">
                         {"href" in row && row.href ? (
-                          <a href={row.href} target="_blank" rel="noopener" className="text-primary hover:underline">{row.value}</a>
+                          <a href={row.href} target="_blank" rel="noopener" className="text-brand-600 hover:underline">{row.value}</a>
                         ) : row.value}
                       </td>
                     </tr>
@@ -194,7 +194,7 @@ export default function AboutPage() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Our Products</p>
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Our Products</p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">取扱製品</h2>
           </MotionDiv>
 
@@ -235,7 +235,7 @@ export default function AboutPage() {
 
       {/* CTA */}
       <section className="py-24 bg-primary relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
+        <div className="absolute inset-0 bg-primary" />
         <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-white/5 blur-3xl" />
         <div className="container relative z-10 text-center">
           <MotionDiv

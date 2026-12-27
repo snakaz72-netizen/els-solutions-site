@@ -90,7 +90,7 @@ export default function ContactPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-6">
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-6">
               Contact Us
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
@@ -343,7 +343,7 @@ export default function ContactPage() {
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                      <MapPin className="w-5 h-5 text-primary" />
+                      <MapPin className="w-5 h-5 text-brand-600" />
                     </div>
                     <div>
                       <p className="text-sm font-medium text-foreground mb-1">所在地</p>
@@ -354,7 +354,7 @@ export default function ContactPage() {
                   </div>
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                      <Phone className="w-5 h-5 text-primary" />
+                      <Phone className="w-5 h-5 text-brand-600" />
                     </div>
                     <div>
                       <p className="text-sm font-medium text-foreground mb-1">電話番号</p>
@@ -363,13 +363,13 @@ export default function ContactPage() {
                   </div>
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                      <Mail className="w-5 h-5 text-primary" />
+                      <Mail className="w-5 h-5 text-brand-600" />
                     </div>
                     <div>
                       <p className="text-sm font-medium text-foreground mb-1">メールアドレス</p>
                       <a
                         href="mailto:info@els-solutions.co.jp"
-                        className="text-sm text-primary hover:underline"
+                        className="text-sm text-brand-600 hover:underline"
                       >
                         info@els-solutions.co.jp
                       </a>

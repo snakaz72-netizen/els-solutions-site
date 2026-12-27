@@ -33,7 +33,7 @@ export default function Header() {
               href={link.href}
               className={`px-4 py-2 rounded-md text-sm font-medium transition-colors no-underline ${
                 pathname === link.href
-                  ? "bg-primary/10 text-primary"
+                  ? "bg-primary/10 text-brand-600"
                   : "text-muted-foreground hover:text-foreground hover:bg-accent"
               }`}
             >
@@ -60,7 +60,7 @@ export default function Header() {
                 href={link.href}
                 className={`px-4 py-3 rounded-md text-sm font-medium transition-colors no-underline ${
                   pathname === link.href
-                    ? "bg-primary/10 text-primary"
+                    ? "bg-primary/10 text-brand-600"
                     : "text-muted-foreground hover:text-foreground hover:bg-accent"
                 }`}
                 onClick={() => setMobileOpen(false)}

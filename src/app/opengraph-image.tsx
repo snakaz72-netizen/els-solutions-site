@@ -29,7 +29,7 @@ export default function Image() {
             left: 0,
             width: 8,
             height: "100%",
-            backgroundColor: "#0071b9",
+            backgroundColor: "#181b39",
           }}
         />
         <div
@@ -73,8 +73,8 @@ export default function Image() {
                 key={product}
                 style={{
                   display: "flex",
-                  backgroundColor: "#eff7fc",
-                  color: "#0071b9",
+                  backgroundColor: "#f3f4f6",
+                  color: "#181b39",
                   fontSize: 24,
                   fontWeight: 600,
                   padding: "12px 24px",

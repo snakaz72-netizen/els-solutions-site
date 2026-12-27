@@ -64,7 +64,7 @@ export default function Page() {
             <>
               <p>当社が扱うCONTINEWMは、エアコンのフィルター部分に置く省エネシートです。内部の静電気を抑えて、熱交換の効率を回復させます。工事がいらず、今お使いのエアコンのまま始められます。</p>
               <p>削減の目安は空調電力の約10%です。効果は機器の状態や使い方で変わるため、電力を測って確かめる方法もご案内しています。</p>
-              <p>製品への質問は<Link href="/faq" className="text-primary underline">よくある質問</Link>にもまとめています。</p>
+              <p>製品への質問は<Link href="/faq" className="text-brand-600 underline">よくある質問</Link>にもまとめています。</p>
             </>
           ),
         },

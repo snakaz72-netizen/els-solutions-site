@@ -151,21 +151,21 @@ const productLinks = [
 
 const colorMap: Record<string, { header: string; badge: string; hover: string; chevron: string; border: string }> = {
   emerald: {
-    header: "bg-brand-600 text-white",
+    header: "bg-primary text-white",
     badge:  "bg-brand-100 text-brand-700",
     hover:  "hover:bg-brand-50/60",
     chevron:"text-brand-600",
     border: "border-brand-300",
   },
   blue: {
-    header: "bg-brand-600 text-white",
+    header: "bg-primary text-white",
     badge:  "bg-brand-100 text-brand-700",
     hover:  "hover:bg-brand-50/60",
     chevron:"text-brand-600",
     border: "border-brand-300",
   },
   teal: {
-    header: "bg-brand-600 text-white",
+    header: "bg-primary text-white",
     badge:  "bg-brand-100 text-brand-700",
     hover:  "hover:bg-brand-50/60",
     chevron:"text-brand-600",
@@ -174,9 +174,9 @@ const colorMap: Record<string, { header: string; badge: string; hover: string; c
 };
 
 const productColorMap: Record<string, string> = {
-  emerald: "bg-brand-600 hover:bg-brand-700",
-  blue:    "bg-brand-600 hover:bg-brand-700",
-  teal:    "bg-brand-600 hover:bg-brand-700",
+  emerald: "bg-primary hover:bg-primary/90",
+  blue:    "bg-primary hover:bg-primary/90",
+  teal:    "bg-primary hover:bg-primary/90",
 };
 
 export default function FaqPage() {
@@ -194,7 +194,7 @@ export default function FaqPage() {
           <div className="absolute top-10 right-0 w-[400px] h-[400px] rounded-full bg-primary/5 blur-3xl" />
           <div className="container relative z-10">
             <MotionDiv className="max-w-2xl" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-4">FAQ</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-4">FAQ</p>
               <h1 className="text-4xl md:text-5xl font-bold text-foreground leading-tight mb-4">
                 よくある質問
               </h1>
@@ -268,7 +268,7 @@ export default function FaqPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Product FAQ</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Product FAQ</p>
               <h2 className="text-2xl md:text-3xl font-bold text-foreground">各製品のFAQはこちら</h2>
             </MotionDiv>
 
@@ -292,7 +292,7 @@ export default function FaqPage() {
                       <span className="font-bold text-foreground text-sm">{p.name}</span>
                     </div>
                     <p className="text-xs text-muted-foreground leading-relaxed flex-1">{p.desc}</p>
-                    <div className="flex items-center gap-1 mt-4 text-xs font-semibold text-primary group-hover:gap-2 transition-all">
+                    <div className="flex items-center gap-1 mt-4 text-xs font-semibold text-brand-600 group-hover:gap-2 transition-all">
                       FAQを見る <ArrowRight className="w-3.5 h-3.5" />
                     </div>
                   </Link>

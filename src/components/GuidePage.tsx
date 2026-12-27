@@ -50,7 +50,7 @@ export default function GuidePage({ path, title, description, published, answer,
             <Link href={product.href} className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-primary-foreground px-8 h-12 font-medium rounded-md transition-colors no-underline">
               {product.label} <ArrowRight className="ml-2 w-4 h-4" />
             </Link>
-            <Link href="/contact" className="inline-flex items-center justify-center px-8 h-12 font-medium rounded-md border border-primary/30 text-primary hover:bg-primary/5 transition-colors no-underline">
+            <Link href="/contact" className="inline-flex items-center justify-center px-8 h-12 font-medium rounded-md border border-primary/30 text-brand-600 hover:bg-primary/5 transition-colors no-underline">
               相談する
             </Link>
           </div>
@@ -58,7 +58,7 @@ export default function GuidePage({ path, title, description, published, answer,
             <p className="mb-2">参考資料</p>
             <ul className="space-y-1">
               {sources.map((s) => (
-                <li key={s.url}><a href={s.url} target="_blank" rel="noopener" className="text-primary hover:underline">{s.label}</a></li>
+                <li key={s.url}><a href={s.url} target="_blank" rel="noopener" className="text-brand-600 hover:underline">{s.label}</a></li>
               ))}
             </ul>
           </div>

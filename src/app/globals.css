@@ -1,17 +1,18 @@
 @import "tailwindcss";
 
-/* コーポレートカラー（ロゴと同じ）：紺 #181B39 / 青 #0071B9 / グレー #6B6F78
-   ページでは brand-50〜900 と primary・foreground を使い、ほかの色は足さない（赤はエラーと必須マークだけ） */
+/* コーポレートカラー（ロゴのシンボルと同じ）
+   主役：紺 #181B39（ボタン・帯・見出し） ／ 差し色：青 #0071B9（リンク・アイコン・小見出し） ／ 補足：グレー #6B6F78
+   中間の青や薄い青は作らない。背景は白とグレーだけ。赤はエラーと必須マークだけ */
 @theme {
-  --color-brand-50: #eff7fc;
-  --color-brand-100: #dcedf8;
-  --color-brand-200: #b5daf0;
-  --color-brand-300: #7fc0e4;
-  --color-brand-400: #3a9bd0;
-  --color-brand-500: #1484c8;
+  --color-brand-50: #f7f8fa;
+  --color-brand-100: #eceef2;
+  --color-brand-200: #d9dce3;
+  --color-brand-300: #b9bdc9;
+  --color-brand-400: #0071b9;
+  --color-brand-500: #0071b9;
   --color-brand-600: #0071b9;
-  --color-brand-700: #005c97;
-  --color-brand-800: #0b3f6c;
+  --color-brand-700: #181b39;
+  --color-brand-800: #181b39;
   --color-brand-900: #181b39;
 }
 
@@ -43,25 +44,25 @@
 }
 
 :root {
-  --primary: #0071b9;
+  --primary: #181b39;
   --primary-foreground: #ffffff;
   --radius: 0.5rem;
-  --background: #fcfdfe;
+  --background: #ffffff;
   --foreground: #181b39;
   --card: oklch(1 0 0);
   --card-foreground: #181b39;
   --popover: oklch(1 0 0);
   --popover-foreground: #181b39;
-  --secondary: #f2f5f8;
+  --secondary: #f3f4f6;
   --secondary-foreground: #181b39;
-  --muted: #eef1f5;
-  --muted-foreground: #5f636c;
-  --accent: #e6eff6;
+  --muted: #eff0f3;
+  --muted-foreground: #6b6f78;
+  --accent: #eceef2;
   --accent-foreground: #181b39;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: #dde2e8;
-  --input: #dde2e8;
+  --border: #dfe1e6;
+  --input: #dfe1e6;
   --ring: #0071b9;
 }
 
@@ -115,9 +116,6 @@
   }
 
   .gradient-text {
-    background: linear-gradient(135deg, #0071b9, #3a9bd0);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: #0071b9;
   }
 }

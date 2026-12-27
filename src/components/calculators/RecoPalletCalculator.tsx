@@ -50,7 +50,7 @@ export default function RecoPalletCalculator() {
               onClick={() => setCount(n)}
               className={`px-3 py-1 rounded-full text-xs font-medium border transition-colors ${
                 count === n
-                  ? "bg-brand-600 text-white border-brand-600"
+                  ? "bg-primary text-white border-brand-600"
                   : "bg-white text-brand-700 border-brand-200 hover:border-brand-500"
               }`}
             >

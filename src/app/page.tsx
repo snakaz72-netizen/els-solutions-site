@@ -42,7 +42,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-6">
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-6">
               ESG &amp; Sustainability Solutions
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-[1.15] mb-8">
@@ -64,7 +64,7 @@ export default function Home() {
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center px-8 h-12 text-base font-medium rounded-md border border-primary/30 text-primary hover:bg-primary/5 transition-colors no-underline"
+                className="inline-flex items-center justify-center px-8 h-12 text-base font-medium rounded-md border border-primary/30 text-brand-600 hover:bg-primary/5 transition-colors no-underline"
               >
                 お問い合わせ
               </Link>
@@ -83,7 +83,7 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Our Values</p>
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Our Values</p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               3つの価値で社会に貢献
             </h2>
@@ -107,9 +107,9 @@ export default function Home() {
               <MotionDiv key={i} variants={fadeInUp}>
                 <div className="bg-secondary/50 hover:bg-secondary transition-colors h-full rounded-lg p-8">
                   <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6">
-                    <item.icon className="w-6 h-6 text-primary" />
+                    <item.icon className="w-6 h-6 text-brand-600" />
                   </div>
-                  <p className="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-1">{item.title}</p>
+                  <p className="text-xs font-medium tracking-[0.2em] uppercase text-brand-600 mb-1">{item.title}</p>
                   <h3 className="text-xl font-bold text-foreground mb-3">{item.subtitle}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{item.description}</p>
                 </div>
@@ -129,7 +129,7 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Products</p>
+            <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Products</p>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">主要プロダクト</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               物流、空調、冷却設備。今ある現場で始められる、環境配慮型の3つの製品をご紹介します。
@@ -172,7 +172,7 @@ export default function Home() {
                       <p className="text-xs text-muted-foreground">天然素材</p>
                     </div>
                   </div>
-                  <Link href="/products/recopallet" className="flex items-center justify-center w-full bg-brand-600 hover:bg-brand-700 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
+                  <Link href="/products/recopallet" className="flex items-center justify-center w-full bg-primary hover:bg-primary/90 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
                     詳しく見る <ArrowRight className="ml-2 w-4 h-4" />
                   </Link>
                 </div>
@@ -240,7 +240,7 @@ export default function Home() {
                       <p className="text-xs text-muted-foreground">簡単設置</p>
                     </div>
                   </div>
-                  <Link href="/products/cm-fiber-cassette" className="flex items-center justify-center w-full bg-brand-600 hover:bg-brand-700 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
+                  <Link href="/products/cm-fiber-cassette" className="flex items-center justify-center w-full bg-primary hover:bg-primary/90 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
                     詳しく見る <ArrowRight className="ml-2 w-4 h-4" />
                   </Link>
                 </div>
@@ -318,7 +318,7 @@ export default function Home() {
               <Link key={g.href} href={g.href} className="block rounded-xl border border-border/50 p-8 hover:shadow-md transition-shadow no-underline">
                 <h3 className="text-xl font-bold text-foreground mb-3">{g.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed mb-4">{g.text}</p>
-                <span className="inline-flex items-center text-sm font-semibold text-primary">読む <ArrowRight className="ml-1 w-4 h-4" /></span>
+                <span className="inline-flex items-center text-sm font-semibold text-brand-600">読む <ArrowRight className="ml-1 w-4 h-4" /></span>
               </Link>
             ))}
           </div>
@@ -327,7 +327,7 @@ export default function Home() {
 
       {/* CTA Section */}
       <section className="py-24 bg-primary relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
+        <div className="absolute inset-0 bg-primary" />
         <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-white/5 blur-3xl" />
         <div className="container relative z-10 text-center">
           <MotionDiv initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>

@@ -117,7 +117,7 @@ export default function ContinewmPage() {
             <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="flex flex-wrap items-center gap-2 mb-6">
                 <span className="inline-block px-4 py-1.5 rounded-full bg-brand-100 text-brand-700 text-sm font-medium">空調省エネシート</span>
-                <span className="inline-block px-4 py-1.5 rounded-full bg-brand-600 text-white text-sm font-semibold">ESG スコープ2 対応</span>
+                <span className="inline-block px-4 py-1.5 rounded-full bg-primary text-white text-sm font-semibold">ESG スコープ2 対応</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
                 CONTINEWM
@@ -140,7 +140,7 @@ export default function ContinewmPage() {
         <section className="py-24 bg-white">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Mechanism</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Mechanism</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品メカニズム</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">CONTINEWMは5つのステップで省エネを実現します。</p>
             </MotionDiv>
@@ -174,7 +174,7 @@ export default function ContinewmPage() {
                     <item.Icon className="w-5 h-5" />
                   </div>
                   <div className="flex items-center gap-4">
-                    <span className="text-2xl font-bold text-primary/30">{item.step}</span>
+                    <span className="text-2xl font-bold text-brand-600/30">{item.step}</span>
                     <h3 className="text-base md:text-lg font-semibold text-foreground">{item.title}</h3>
                   </div>
                 </MotionDiv>
@@ -187,7 +187,7 @@ export default function ContinewmPage() {
         <section className="py-24 bg-secondary/30">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Specifications</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Specifications</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品規格</h2>
             </MotionDiv>
 
@@ -212,7 +212,7 @@ export default function ContinewmPage() {
         <section className="py-24 bg-white">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Advantages</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Advantages</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">導入メリット</h2>
             </MotionDiv>
 
@@ -225,9 +225,9 @@ export default function ContinewmPage() {
                 <MotionDiv key={i} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: i * 0.15 }}>
                   <div className="bg-secondary/50 hover:bg-secondary transition-colors h-full rounded-lg p-8 text-center">
                     <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-6">
-                      <item.icon className="w-7 h-7 text-primary" />
+                      <item.icon className="w-7 h-7 text-brand-600" />
                     </div>
-                    <p className="text-xs font-medium tracking-[0.2em] uppercase text-primary mb-1">{item.subtitle}</p>
+                    <p className="text-xs font-medium tracking-[0.2em] uppercase text-brand-600 mb-1">{item.subtitle}</p>
                     <h3 className="text-xl font-bold text-foreground mb-3">{item.title}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{item.description}</p>
                   </div>
@@ -241,7 +241,7 @@ export default function ContinewmPage() {
         <section className="py-24 bg-secondary/30">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Side Effects</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Side Effects</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">副次効果</h2>
             </MotionDiv>
             {/* 資料より */}
@@ -288,7 +288,7 @@ export default function ContinewmPage() {
         <section className="py-24 bg-white">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Adaptable Type</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Adaptable Type</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">適応タイプ</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 あらゆるタイプのエアコンに取付け可能です。フィルターのサイズに合わせてカットできます。
@@ -316,7 +316,7 @@ export default function ContinewmPage() {
                 <MotionDiv key={i} initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: i * 0.08 }}
                   className="flex flex-col items-center gap-3 p-6 rounded-xl bg-secondary/50 hover:bg-secondary transition-colors"
                 >
-                  <type.Icon className="w-8 h-8 text-primary/60" />
+                  <type.Icon className="w-8 h-8 text-brand-600/60" />
                   <span className="text-sm font-medium text-foreground text-center">{type.name}</span>
                 </MotionDiv>
               ))}
@@ -326,7 +326,7 @@ export default function ContinewmPage() {
 
         {/* 国内導入実績 */}
         <section className="py-24 bg-primary text-white relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
+          <div className="absolute inset-0 bg-primary" />
           <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full bg-white/5 blur-3xl" />
           <div className="container relative z-10">
             <MotionDiv className="text-center mb-16" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
@@ -360,7 +360,7 @@ export default function ContinewmPage() {
         <section className="py-24 bg-white">
           <div className="container max-w-4xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">Calculator</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Calculator</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">省エネ・CO₂削減効果を計算する</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 エアコン台数や電力使用量を入力して、年間節電額・CO₂削減量をシミュレーションできます。
@@ -374,7 +374,7 @@ export default function ContinewmPage() {
         <section className="py-24 bg-secondary/30">
           <div className="container max-w-3xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-primary mb-3">FAQ</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">FAQ</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">よくある質問</h2>
             </MotionDiv>
 
@@ -386,7 +386,7 @@ export default function ContinewmPage() {
                       <span className="font-semibold text-foreground text-sm md:text-base">
                         Q{i + 1}. {item.q}
                       </span>
-                      <ChevronDown className="w-5 h-5 text-primary shrink-0 group-open:rotate-180 transition-transform duration-200" />
+                      <ChevronDown className="w-5 h-5 text-brand-600 shrink-0 group-open:rotate-180 transition-transform duration-200" />
                     </summary>
                     <div className="px-6 pb-5 pt-1">
                       <p className="text-sm text-muted-foreground leading-relaxed border-l-2 border-brand-300 pl-4">
@@ -408,7 +408,7 @@ export default function ContinewmPage() {
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
                 製品の詳細や価格、導入に関するご相談など、お気軽にお問い合わせください。
                 認定販売員が的確なご提案とサポートを提供いたします。<br />
-                <Link href="/guides/scope2-air-conditioning" className="text-primary underline">スコープ2を空調で減らす方法はこちら</Link>
+                <Link href="/guides/scope2-air-conditioning" className="text-brand-600 underline">スコープ2を空調で減らす方法はこちら</Link>
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-brand-50 text-brand-700 border border-brand-600 px-10 h-12 text-base font-semibold rounded-md no-underline">

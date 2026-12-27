@@ -154,7 +154,7 @@ export default function ContinewmCalculator() {
           </div>
         )}
 
-        <div className={`bg-brand-600 rounded-xl p-5 text-center ${hasDemand ? "" : "sm:col-span-2 md:col-span-1 md:col-start-1"}`}>
+        <div className={`bg-primary rounded-xl p-5 text-center ${hasDemand ? "" : "sm:col-span-2 md:col-span-1 md:col-start-1"}`}>
           <p className="text-sm text-brand-200 mb-1">合計削減額</p>
           <p className="text-3xl font-bold text-white">{totalSaving.toLocaleString()}</p>
           <p className="text-sm font-semibold text-brand-100 mt-0.5">円/年</p>

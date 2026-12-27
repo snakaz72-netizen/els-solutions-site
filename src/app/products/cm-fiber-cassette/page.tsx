@@ -190,7 +190,7 @@ export default function CmFiberCassettePage() {
               </p>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center bg-brand-600 hover:bg-brand-700 text-white px-8 h-12 text-base font-medium rounded-md transition-colors no-underline"
+                className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-white px-8 h-12 text-base font-medium rounded-md transition-colors no-underline"
               >
                 お問い合わせ <ArrowRight className="ml-2 w-4 h-4" />
               </Link>
@@ -306,13 +306,13 @@ export default function CmFiberCassettePage() {
                 {[
                   {
                     name: "CMFC-S",
-                    color: "bg-brand-600",
+                    color: "bg-primary",
                     role: "スケール・サビ等の析出による除去",
                     desc: "スケール・サビ・析出物をCMFに吸着させ、設備や配管を保護します。",
                   },
                   {
                     name: "CMFC-A",
-                    color: "bg-brand-700",
+                    color: "bg-primary",
                     role: "藻類および細菌類の制菌",
                     desc: "藻類・細菌類の繁殖を抑制し、水質の清潔さを維持します。",
                   },
@@ -402,7 +402,7 @@ export default function CmFiberCassettePage() {
                       "設置完了。効果は設置直後から発揮されます",
                     ].map((step, i) => (
                       <li key={i} className="flex items-start gap-3 text-sm text-muted-foreground">
-                        <span className="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                           {i + 1}
                         </span>
                         {step}
@@ -448,7 +448,7 @@ export default function CmFiberCassettePage() {
                 <MotionDiv key={i} variants={fadeInUp}>
                   <div className="relative bg-brand-50 border border-brand-200 rounded-xl p-6 h-full">
                     <span className="text-xs font-bold text-brand-500 tracking-widest uppercase">{s.step}</span>
-                    <div className="w-10 h-10 rounded-lg bg-brand-600 flex items-center justify-center my-3">
+                    <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center my-3">
                       <s.icon className="w-5 h-5 text-white" />
                     </div>
                     <h3 className="text-base font-bold text-foreground mb-2">{s.title}</h3>
@@ -464,8 +464,8 @@ export default function CmFiberCassettePage() {
         </section>
 
         {/* 導入事例 */}
-        <section className="py-24 bg-brand-600 text-white relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
+        <section className="py-24 bg-primary text-white relative overflow-hidden">
+          <div className="absolute inset-0 bg-primary" />
           <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full bg-white/5 blur-3xl" />
           <div className="container relative z-10">
             <MotionDiv className="text-center mb-14" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
@@ -573,7 +573,7 @@ export default function CmFiberCassettePage() {
                 <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-brand-50 text-brand-700 border border-brand-600 px-10 h-12 text-base font-semibold rounded-md no-underline">
                   資料請求はこちら
                 </Link>
-                <Link href="/contact" className="inline-flex items-center justify-center bg-brand-600 hover:bg-brand-700 text-white px-10 h-12 text-base font-medium rounded-md transition-colors no-underline">
+                <Link href="/contact" className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-white px-10 h-12 text-base font-medium rounded-md transition-colors no-underline">
                   お問い合わせ <ArrowRight className="ml-2 w-4 h-4" />
                 </Link>
               </div>
