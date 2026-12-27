@@ -118,8 +118,8 @@ export default function ContactPage() {
             >
               {isSuccess ? (
                 <div className="border border-border/50 shadow-md rounded-lg p-12 text-center">
-                  <div className="w-16 h-16 rounded-full bg-emerald-100 flex items-center justify-center mx-auto mb-6">
-                    <CheckCircle className="w-8 h-8 text-emerald-600" />
+                  <div className="w-16 h-16 rounded-full bg-brand-100 flex items-center justify-center mx-auto mb-6">
+                    <CheckCircle className="w-8 h-8 text-brand-600" />
                   </div>
                   <h3 className="text-2xl font-bold text-foreground mb-4">
                     お問い合わせを受け付けました

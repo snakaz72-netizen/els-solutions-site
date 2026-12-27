@@ -93,13 +93,13 @@ export default function RecopalletPage() {
       <div>
         {/* Hero */}
         <section className="relative py-24 md:py-32 overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-emerald-50 via-background to-emerald-50/30" />
-          <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-emerald-100/50 blur-3xl" />
+          <div className="absolute inset-0 bg-gradient-to-br from-brand-50 via-background to-brand-50/30" />
+          <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-brand-100/50 blur-3xl" />
           <div className="container relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="flex flex-wrap items-center gap-2 mb-6">
-                <span className="inline-block px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-700 text-sm font-medium">環境配慮型パレット</span>
-                <span className="inline-block px-4 py-1.5 rounded-full bg-emerald-600 text-white text-sm font-semibold">ESG スコープ3 対応</span>
+                <span className="inline-block px-4 py-1.5 rounded-full bg-brand-100 text-brand-700 text-sm font-medium">環境配慮型パレット</span>
+                <span className="inline-block px-4 py-1.5 rounded-full bg-brand-600 text-white text-sm font-semibold">ESG スコープ3 対応</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">RECO PALLET</h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl">
@@ -119,14 +119,14 @@ export default function RecopalletPage() {
         <section className="py-24 bg-white">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-600 mb-3">Background</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Background</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">パレット市場の課題</h2>
             </MotionDiv>
 
             <div className="mb-16">
               <MotionDiv initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="mb-8">
                 <h3 className="text-xl font-bold text-foreground mb-4 flex items-center gap-2">
-                  <Factory className="w-5 h-5 text-red-500" />
+                  <Factory className="w-5 h-5 text-muted-foreground" />
                   世界のパレット市場の現状
                 </h3>
                 <p className="text-muted-foreground leading-relaxed max-w-3xl">
@@ -135,12 +135,12 @@ export default function RecopalletPage() {
                 </p>
               </MotionDiv>
               <MotionDiv initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.1 }} className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl">
-                <div className="border border-red-100 bg-red-50/50 rounded-lg p-6 text-center">
-                  <p className="text-2xl font-bold text-red-600 mb-1">350億$</p>
+                <div className="border border-border bg-secondary/60 rounded-lg p-6 text-center">
+                  <p className="text-2xl font-bold text-foreground mb-1">350億$</p>
                   <p className="text-xs text-muted-foreground">世界パレット市場規模</p>
                 </div>
-                <div className="border border-red-100 bg-red-50/50 rounded-lg p-6 text-center">
-                  <p className="text-2xl font-bold text-red-600 mb-1">30億枚</p>
+                <div className="border border-border bg-secondary/60 rounded-lg p-6 text-center">
+                  <p className="text-2xl font-bold text-foreground mb-1">30億枚</p>
                   <p className="text-xs text-muted-foreground">年間生産量（森林破壊の一因）</p>
                 </div>
               </MotionDiv>
@@ -149,7 +149,7 @@ export default function RecopalletPage() {
             <div>
               <MotionDiv initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.2 }} className="mb-8">
                 <h3 className="text-xl font-bold text-foreground mb-4 flex items-center gap-2">
-                  <Leaf className="w-5 h-5 text-emerald-600" />
+                  <Leaf className="w-5 h-5 text-brand-600" />
                   RECO PALLETの解決策
                 </h3>
                 <p className="text-muted-foreground leading-relaxed max-w-3xl">
@@ -159,12 +159,12 @@ export default function RecopalletPage() {
                 </p>
               </MotionDiv>
               <MotionDiv initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.3 }} className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl">
-                <div className="border border-emerald-100 bg-emerald-50/50 rounded-lg p-6 text-center">
-                  <p className="text-2xl font-bold text-emerald-600 mb-1">0%</p>
+                <div className="border border-brand-100 bg-brand-50/50 rounded-lg p-6 text-center">
+                  <p className="text-2xl font-bold text-brand-600 mb-1">0%</p>
                   <p className="text-xs text-muted-foreground">RECO PALLETの森林破壊</p>
                 </div>
-                <div className="border border-emerald-100 bg-emerald-50/50 rounded-lg p-6 text-center">
-                  <p className="text-2xl font-bold text-emerald-600 mb-1">実質ゼロ</p>
+                <div className="border border-brand-100 bg-brand-50/50 rounded-lg p-6 text-center">
+                  <p className="text-2xl font-bold text-brand-600 mb-1">実質ゼロ</p>
                   <p className="text-xs text-muted-foreground">製造時CO₂排出量（太陽光発電100%）</p>
                 </div>
               </MotionDiv>
@@ -176,20 +176,20 @@ export default function RecopalletPage() {
         <section className="py-24 bg-secondary/30">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-600 mb-3">Specifications</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Specifications</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品仕様</h2>
             </MotionDiv>
             {/* 共通スペックテーブル */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
               {[
-                { title: "シングルパレット", subtitle: "輸出・床置き用 ※ネスティング可能", headerBg: "bg-emerald-600" },
-                { title: "ダブルパレット",   subtitle: "荷物の積載・保管用", headerBg: "bg-emerald-700" },
+                { title: "シングルパレット", subtitle: "輸出・床置き用 ※ネスティング可能", headerBg: "bg-brand-600" },
+                { title: "ダブルパレット",   subtitle: "荷物の積載・保管用", headerBg: "bg-brand-700" },
               ].map((pallet, pi) => (
                 <MotionDiv key={pi} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: pi * 0.15 }}>
                   <div className="border border-border/50 shadow-lg overflow-hidden h-full rounded-lg">
                     <div className={`${pallet.headerBg} text-white px-6 py-4`}>
                       <h3 className="text-lg font-bold">{pallet.title}</h3>
-                      <p className="text-sm text-emerald-100">{pallet.subtitle}</p>
+                      <p className="text-sm text-brand-100">{pallet.subtitle}</p>
                     </div>
                     <table className="w-full">
                       <tbody>
@@ -206,7 +206,7 @@ export default function RecopalletPage() {
                           <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-secondary/30"}>
                             <td className="px-6 py-4">
                               <div className="flex items-center gap-3">
-                                <row.Icon className="w-4 h-4 text-emerald-600 shrink-0" />
+                                <row.Icon className="w-4 h-4 text-brand-600 shrink-0" />
                                 <span className="text-sm font-medium text-foreground">{row.label}</span>
                               </div>
                             </td>
@@ -226,11 +226,11 @@ export default function RecopalletPage() {
 
               {/* シングルタイプ */}
               <div className="mb-8">
-                <div className="inline-block px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-semibold mb-3">シングルタイプ</div>
+                <div className="inline-block px-3 py-1 rounded-full bg-brand-600 text-white text-xs font-semibold mb-3">シングルタイプ</div>
                 <div className="overflow-x-auto rounded-lg border border-border/50 shadow">
                   <table className="w-full text-sm min-w-[640px]">
                     <thead>
-                      <tr className="bg-emerald-600 text-white">
+                      <tr className="bg-brand-600 text-white">
                         {["型番", "サイズ (mm)", "重量", "動的負荷", "静的負荷", "MOQ"].map((h) => (
                           <th key={h} className="px-4 py-3 text-left font-semibold whitespace-nowrap">{h}</th>
                         ))}
@@ -238,7 +238,7 @@ export default function RecopalletPage() {
                     </thead>
                     <tbody>
                       {singleLineup.map((row, i) => (
-                        <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-emerald-50/50"}>
+                        <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-brand-50/50"}>
                           <td className="px-4 py-3 font-mono font-medium text-foreground">{row.model}</td>
                           <td className="px-4 py-3 text-muted-foreground">{row.size}</td>
                           <td className="px-4 py-3 text-muted-foreground">{row.weight}</td>
@@ -254,11 +254,11 @@ export default function RecopalletPage() {
 
               {/* ダブルタイプ */}
               <div>
-                <div className="inline-block px-3 py-1 rounded-full bg-emerald-700 text-white text-xs font-semibold mb-3">ダブルタイプ</div>
+                <div className="inline-block px-3 py-1 rounded-full bg-brand-700 text-white text-xs font-semibold mb-3">ダブルタイプ</div>
                 <div className="overflow-x-auto rounded-lg border border-border/50 shadow">
                   <table className="w-full text-sm min-w-[640px]">
                     <thead>
-                      <tr className="bg-emerald-700 text-white">
+                      <tr className="bg-brand-700 text-white">
                         {["型番", "サイズ (mm)", "重量", "動的負荷", "静的負荷", "MOQ"].map((h) => (
                           <th key={h} className="px-4 py-3 text-left font-semibold whitespace-nowrap">{h}</th>
                         ))}
@@ -266,7 +266,7 @@ export default function RecopalletPage() {
                     </thead>
                     <tbody>
                       {doubleLineup.map((row, i) => (
-                        <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-emerald-50/50"}>
+                        <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-brand-50/50"}>
                           <td className="px-4 py-3 font-mono font-medium text-foreground">{row.model}</td>
                           <td className="px-4 py-3 text-muted-foreground">{row.size}</td>
                           <td className="px-4 py-3 text-muted-foreground">{row.weight}</td>
@@ -290,7 +290,7 @@ export default function RecopalletPage() {
         <section className="py-24 bg-white">
           <div className="container max-w-4xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-600 mb-3">Calculator</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Calculator</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">CO₂削減量を計算する</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 導入枚数を入力して、CO₂削減効果をシミュレーションできます。ESGレポートの参考値としてご活用ください。
@@ -304,7 +304,7 @@ export default function RecopalletPage() {
         <section className="py-24 bg-secondary/30">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-600 mb-3">Features</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Features</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">RECO PALLETの特長</h2>
             </MotionDiv>
 
@@ -318,9 +318,9 @@ export default function RecopalletPage() {
                 { icon: Globe,    title: "国際規格適合",           description: "ISPM15免除認証取得済み。200℃高温プレス製造のため燻蒸処理が不要で、輸出通関をスムーズに行えます。" },
               ].map((feature, i) => (
                 <MotionDiv key={i} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: i * 0.1 }}>
-                  <div className="bg-white hover:bg-emerald-50/50 transition-colors h-full rounded-lg p-8 border border-border/30">
-                    <div className="w-12 h-12 rounded-lg bg-emerald-100 flex items-center justify-center mb-6">
-                      <feature.icon className="w-6 h-6 text-emerald-600" />
+                  <div className="bg-white hover:bg-brand-50/50 transition-colors h-full rounded-lg p-8 border border-border/30">
+                    <div className="w-12 h-12 rounded-lg bg-brand-100 flex items-center justify-center mb-6">
+                      <feature.icon className="w-6 h-6 text-brand-600" />
                     </div>
                     <h3 className="text-lg font-bold text-foreground mb-3">{feature.title}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{feature.description}</p>
@@ -332,12 +332,12 @@ export default function RecopalletPage() {
         </section>
 
         {/* ESG Contribution */}
-        <section className="py-24 bg-emerald-600 text-white relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-emerald-600 via-emerald-700 to-emerald-800" />
+        <section className="py-24 bg-brand-600 text-white relative overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
           <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full bg-white/5 blur-3xl" />
           <div className="container relative z-10">
             <MotionDiv className="text-center mb-16" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-200 mb-3">ESG Contribution</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-200 mb-3">ESG Contribution</p>
               <h2 className="text-3xl md:text-4xl font-bold mb-4">ESG・SDGs・脱炭素への貢献</h2>
             </MotionDiv>
             {/* 資料より */}
@@ -346,7 +346,7 @@ export default function RecopalletPage() {
                 <a href="/images/slides/reco-p4.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
                   <img src="/images/slides/reco-p4.jpg" alt="農業廃棄物からパレットを製造し、使用後はバイオマス燃料として再利用する循環の流れ" width={1287} height={910} loading="lazy" className="w-full h-auto" />
                 </a>
-                <figcaption className="text-xs text-emerald-100 mt-2 text-center">農業廃棄物の回収から製造・使用・再利用までの循環</figcaption>
+                <figcaption className="text-xs text-brand-100 mt-2 text-center">農業廃棄物の回収から製造・使用・再利用までの循環</figcaption>
               </figure>
             </div>
 
@@ -357,12 +357,12 @@ export default function RecopalletPage() {
                 { letter: "G", title: "ガバナンス", items: ["サプライチェーンの透明性", "品質管理の徹底", "国際規格への準拠（ISPM15免除）"] },
               ].map((esg, i) => (
                 <MotionDiv key={i} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: i * 0.15 }} className="bg-white/10 backdrop-blur-sm rounded-xl p-8">
-                  <div className="text-4xl font-bold text-emerald-200 mb-2">{esg.letter}</div>
+                  <div className="text-4xl font-bold text-brand-200 mb-2">{esg.letter}</div>
                   <h3 className="text-xl font-bold mb-4">{esg.title}</h3>
                   <ul className="space-y-3">
                     {esg.items.map((item, j) => (
                       <li key={j} className="flex items-start gap-3 text-sm text-white/80">
-                        <CheckCircle className="w-4 h-4 text-emerald-300 shrink-0 mt-0.5" />
+                        <CheckCircle className="w-4 h-4 text-brand-300 shrink-0 mt-0.5" />
                         {item}
                       </li>
                     ))}
@@ -377,7 +377,7 @@ export default function RecopalletPage() {
         <section className="py-24 bg-white">
           <div className="container max-w-3xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-emerald-600 mb-3">FAQ</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">FAQ</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">よくある質問</h2>
             </MotionDiv>
 
@@ -385,14 +385,14 @@ export default function RecopalletPage() {
               <div className="divide-y divide-border/50 border border-border/50 rounded-xl overflow-hidden">
                 {faqItems.map((item, i) => (
                   <details key={i} className="group bg-white">
-                    <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none hover:bg-emerald-50/50 transition-colors">
+                    <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none hover:bg-brand-50/50 transition-colors">
                       <span className="font-semibold text-foreground text-sm md:text-base">
                         Q{i + 1}. {item.q}
                       </span>
-                      <ChevronDown className="w-5 h-5 text-emerald-600 shrink-0 group-open:rotate-180 transition-transform duration-200" />
+                      <ChevronDown className="w-5 h-5 text-brand-600 shrink-0 group-open:rotate-180 transition-transform duration-200" />
                     </summary>
                     <div className="px-6 pb-5 pt-1">
-                      <p className="text-sm text-muted-foreground leading-relaxed border-l-2 border-emerald-300 pl-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed border-l-2 border-brand-300 pl-4">
                         {item.a}
                       </p>
                     </div>
@@ -410,13 +410,13 @@ export default function RecopalletPage() {
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">RECO PALLETの導入をご検討ください</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
                 製品の詳細や価格、グリーン調達のご相談など、お気軽にお問い合わせください。<br />
-                <Link href="/guides/scope3-logistics" className="text-emerald-700 underline">スコープ3を物流で減らす方法はこちら</Link>
+                <Link href="/guides/scope3-logistics" className="text-brand-700 underline">スコープ3を物流で減らす方法はこちら</Link>
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-600 px-10 h-12 text-base font-semibold rounded-md no-underline">
+                <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-brand-50 text-brand-700 border border-brand-600 px-10 h-12 text-base font-semibold rounded-md no-underline">
                   資料請求はこちら
                 </Link>
-                <Link href="/contact" className="inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white px-10 h-12 text-base font-medium rounded-md transition-colors no-underline">
+                <Link href="/contact" className="inline-flex items-center justify-center bg-brand-600 hover:bg-brand-700 text-white px-10 h-12 text-base font-medium rounded-md transition-colors no-underline">
                   お問い合わせ <ArrowRight className="ml-2 w-4 h-4" />
                 </Link>
               </div>

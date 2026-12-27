@@ -33,10 +33,10 @@ const products = [
     badge: "ESGスコープ3対応",
     desc: "ヤシ殻×バイオマス廃材製エコパレット。農業廃棄物を原料に森林破壊ゼロ。製造工場は太陽光発電100%使用。",
     icon: TreePine,
-    badgeColor: "bg-emerald-100 text-emerald-700",
-    btnColor:   "border-emerald-300 text-emerald-700 hover:bg-emerald-50",
-    iconBg:     "bg-emerald-100",
-    iconColor:  "text-emerald-600",
+    badgeColor: "bg-brand-100 text-brand-700",
+    btnColor:   "border-brand-300 text-brand-700 hover:bg-brand-50",
+    iconBg:     "bg-brand-100",
+    iconColor:  "text-brand-600",
   },
   {
     href: "/products/continewm",
@@ -44,10 +44,10 @@ const products = [
     badge: "ESGスコープ2対応",
     desc: "空調省エネシート。エアコンのフィルターに置くだけで消費電力を削減。日米特許取得済み・国内約8,000箇所導入。",
     icon: Zap,
-    badgeColor: "bg-blue-100 text-blue-700",
-    btnColor:   "border-blue-300 text-blue-700 hover:bg-blue-50",
-    iconBg:     "bg-blue-100",
-    iconColor:  "text-blue-600",
+    badgeColor: "bg-brand-100 text-brand-700",
+    btnColor:   "border-brand-300 text-brand-700 hover:bg-brand-50",
+    iconBg:     "bg-brand-100",
+    iconColor:  "text-brand-600",
   },
   {
     href: "/products/cm-fiber-cassette",
@@ -55,10 +55,10 @@ const products = [
     badge: "ノンケミカル",
     desc: "冷水チラー用洗浄カセット。循環水に置くだけでスケール・藻類・細菌類を除去。動力源不要・再利用可能。",
     icon: Layers,
-    badgeColor: "bg-teal-100 text-teal-700",
-    btnColor:   "border-teal-300 text-teal-700 hover:bg-teal-50",
-    iconBg:     "bg-teal-100",
-    iconColor:  "text-teal-600",
+    badgeColor: "bg-brand-100 text-brand-700",
+    btnColor:   "border-brand-300 text-brand-700 hover:bg-brand-50",
+    iconBg:     "bg-brand-100",
+    iconColor:  "text-brand-600",
   },
 ];
 
@@ -235,7 +235,7 @@ export default function AboutPage() {
 
       {/* CTA */}
       <section className="py-24 bg-primary relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-primary/80" />
+        <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
         <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-white/5 blur-3xl" />
         <div className="container relative z-10 text-center">
           <MotionDiv

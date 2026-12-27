@@ -111,13 +111,13 @@ export default function ContinewmPage() {
       <div>
         {/* Hero */}
         <section className="relative py-24 md:py-32 overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-background to-blue-50/30" />
-          <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-blue-100/50 blur-3xl" />
+          <div className="absolute inset-0 bg-gradient-to-br from-brand-50 via-background to-brand-50/30" />
+          <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-brand-100/50 blur-3xl" />
           <div className="container relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="flex flex-wrap items-center gap-2 mb-6">
-                <span className="inline-block px-4 py-1.5 rounded-full bg-blue-100 text-blue-700 text-sm font-medium">空調省エネシート</span>
-                <span className="inline-block px-4 py-1.5 rounded-full bg-blue-600 text-white text-sm font-semibold">ESG スコープ2 対応</span>
+                <span className="inline-block px-4 py-1.5 rounded-full bg-brand-100 text-brand-700 text-sm font-medium">空調省エネシート</span>
+                <span className="inline-block px-4 py-1.5 rounded-full bg-brand-600 text-white text-sm font-semibold">ESG スコープ2 対応</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
                 CONTINEWM
@@ -161,11 +161,11 @@ export default function ContinewmPage() {
 
             <div className="max-w-3xl mx-auto space-y-4">
               {[
-                { step: "01", title: "CONTINEWMが空気のプラス帯電を解消",  Icon: Zap,        color: "bg-blue-50 text-blue-600" },
-                { step: "02", title: "エアコンの熱交換効率を回復",          Icon: Thermometer, color: "bg-blue-100 text-blue-700" },
-                { step: "03", title: "設定温度に早く到達し長時間キープ",    Icon: Snowflake,   color: "bg-blue-200/60 text-blue-700" },
-                { step: "04", title: "コンプレッサーの稼働が緩やかに",      Icon: Wind,        color: "bg-blue-300/50 text-blue-800" },
-                { step: "05", title: "省エネ・CO₂削減を実現",             Icon: Leaf,        color: "bg-emerald-100 text-emerald-700" },
+                { step: "01", title: "CONTINEWMが空気のプラス帯電を解消",  Icon: Zap,        color: "bg-brand-50 text-brand-600" },
+                { step: "02", title: "エアコンの熱交換効率を回復",          Icon: Thermometer, color: "bg-brand-100 text-brand-700" },
+                { step: "03", title: "設定温度に早く到達し長時間キープ",    Icon: Snowflake,   color: "bg-brand-200/60 text-brand-700" },
+                { step: "04", title: "コンプレッサーの稼働が緩やかに",      Icon: Wind,        color: "bg-brand-300/50 text-brand-800" },
+                { step: "05", title: "省エネ・CO₂削減を実現",             Icon: Leaf,        color: "bg-brand-100 text-brand-700" },
               ].map((item, i) => (
                 <MotionDiv key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: i * 0.1 }}
                   className="flex items-center gap-6 p-6 rounded-xl bg-secondary/30 hover:bg-secondary/60 transition-colors"
@@ -257,8 +257,8 @@ export default function ContinewmPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               <MotionDiv initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
                 <div className="h-full border border-border/50 shadow-md rounded-lg p-8 bg-white">
-                  <div className="w-12 h-12 rounded-lg bg-blue-100 flex items-center justify-center mb-6">
-                    <AirVent className="w-6 h-6 text-blue-600" />
+                  <div className="w-12 h-12 rounded-lg bg-brand-100 flex items-center justify-center mb-6">
+                    <AirVent className="w-6 h-6 text-brand-600" />
                   </div>
                   <h3 className="text-lg font-bold text-foreground mb-3">熱交換器の埃付着軽減</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
@@ -270,8 +270,8 @@ export default function ContinewmPage() {
               </MotionDiv>
               <MotionDiv initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
                 <div className="h-full border border-border/50 shadow-md rounded-lg p-8 bg-white">
-                  <div className="w-12 h-12 rounded-lg bg-emerald-100 flex items-center justify-center mb-6">
-                    <Wind className="w-6 h-6 text-emerald-600" />
+                  <div className="w-12 h-12 rounded-lg bg-brand-100 flex items-center justify-center mb-6">
+                    <Wind className="w-6 h-6 text-brand-600" />
                   </div>
                   <h3 className="text-lg font-bold text-foreground mb-3">空気中のニオイ軽減</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
@@ -326,7 +326,7 @@ export default function ContinewmPage() {
 
         {/* 国内導入実績 */}
         <section className="py-24 bg-primary text-white relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-primary/80" />
+          <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
           <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full bg-white/5 blur-3xl" />
           <div className="container relative z-10">
             <MotionDiv className="text-center mb-16" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
@@ -382,14 +382,14 @@ export default function ContinewmPage() {
               <div className="divide-y divide-border/50 border border-border/50 rounded-xl overflow-hidden">
                 {faqItems.map((item, i) => (
                   <details key={i} className="group bg-white">
-                    <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none hover:bg-blue-50/50 transition-colors">
+                    <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none hover:bg-brand-50/50 transition-colors">
                       <span className="font-semibold text-foreground text-sm md:text-base">
                         Q{i + 1}. {item.q}
                       </span>
                       <ChevronDown className="w-5 h-5 text-primary shrink-0 group-open:rotate-180 transition-transform duration-200" />
                     </summary>
                     <div className="px-6 pb-5 pt-1">
-                      <p className="text-sm text-muted-foreground leading-relaxed border-l-2 border-blue-300 pl-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed border-l-2 border-brand-300 pl-4">
                         {item.a}
                       </p>
                     </div>
@@ -411,7 +411,7 @@ export default function ContinewmPage() {
                 <Link href="/guides/scope2-air-conditioning" className="text-primary underline">スコープ2を空調で減らす方法はこちら</Link>
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-blue-50 text-blue-700 border border-blue-600 px-10 h-12 text-base font-semibold rounded-md no-underline">
+                <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-brand-50 text-brand-700 border border-brand-600 px-10 h-12 text-base font-semibold rounded-md no-underline">
                   資料請求はこちら
                 </Link>
                 <Link href="/contact" className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-primary-foreground px-10 h-12 text-base font-medium rounded-md transition-colors no-underline">

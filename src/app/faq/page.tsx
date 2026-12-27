@@ -151,32 +151,32 @@ const productLinks = [
 
 const colorMap: Record<string, { header: string; badge: string; hover: string; chevron: string; border: string }> = {
   emerald: {
-    header: "bg-emerald-600 text-white",
-    badge:  "bg-emerald-100 text-emerald-700",
-    hover:  "hover:bg-emerald-50/60",
-    chevron:"text-emerald-600",
-    border: "border-emerald-300",
+    header: "bg-brand-600 text-white",
+    badge:  "bg-brand-100 text-brand-700",
+    hover:  "hover:bg-brand-50/60",
+    chevron:"text-brand-600",
+    border: "border-brand-300",
   },
   blue: {
-    header: "bg-blue-600 text-white",
-    badge:  "bg-blue-100 text-blue-700",
-    hover:  "hover:bg-blue-50/60",
-    chevron:"text-blue-600",
-    border: "border-blue-300",
+    header: "bg-brand-600 text-white",
+    badge:  "bg-brand-100 text-brand-700",
+    hover:  "hover:bg-brand-50/60",
+    chevron:"text-brand-600",
+    border: "border-brand-300",
   },
   teal: {
-    header: "bg-teal-600 text-white",
-    badge:  "bg-teal-100 text-teal-700",
-    hover:  "hover:bg-teal-50/60",
-    chevron:"text-teal-600",
-    border: "border-teal-300",
+    header: "bg-brand-600 text-white",
+    badge:  "bg-brand-100 text-brand-700",
+    hover:  "hover:bg-brand-50/60",
+    chevron:"text-brand-600",
+    border: "border-brand-300",
   },
 };
 
 const productColorMap: Record<string, string> = {
-  emerald: "bg-emerald-600 hover:bg-emerald-700",
-  blue:    "bg-blue-600 hover:bg-blue-700",
-  teal:    "bg-teal-600 hover:bg-teal-700",
+  emerald: "bg-brand-600 hover:bg-brand-700",
+  blue:    "bg-brand-600 hover:bg-brand-700",
+  teal:    "bg-brand-600 hover:bg-brand-700",
 };
 
 export default function FaqPage() {

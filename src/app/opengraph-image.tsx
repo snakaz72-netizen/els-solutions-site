@@ -29,7 +29,7 @@ export default function Image() {
             left: 0,
             width: 8,
             height: "100%",
-            backgroundColor: "#16a34a",
+            backgroundColor: "#0071b9",
           }}
         />
         <div
@@ -46,7 +46,7 @@ export default function Image() {
               display: "flex",
               fontSize: 48,
               fontWeight: 700,
-              color: "#111827",
+              color: "#181b39",
             }}
           >
             ELSソリューションズ株式会社
@@ -55,7 +55,7 @@ export default function Image() {
             style={{
               display: "flex",
               fontSize: 32,
-              color: "#6b7280",
+              color: "#6b6f78",
               marginTop: 24,
             }}
           >
@@ -73,8 +73,8 @@ export default function Image() {
                 key={product}
                 style={{
                   display: "flex",
-                  backgroundColor: "#f0fdf4",
-                  color: "#16a34a",
+                  backgroundColor: "#eff7fc",
+                  color: "#0071b9",
                   fontSize: 24,
                   fontWeight: 600,
                   padding: "12px 24px",
@@ -97,7 +97,7 @@ export default function Image() {
             style={{
               display: "flex",
               fontSize: 24,
-              color: "#9ca3af",
+              color: "#6b6f78",
             }}
           >
             els-solutions.co.jp

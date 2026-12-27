@@ -32,19 +32,19 @@ export default function ContinewmCalculator() {
   const totalSaving = annualSaving + (demandSaving ?? 0);
 
   return (
-    <div className="bg-blue-50 border border-blue-200 rounded-xl p-6 md:p-8">
+    <div className="bg-brand-50 border border-brand-200 rounded-xl p-6 md:p-8">
       {/* Inputs grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 
         {/* エアコン台数 */}
         <div>
           <label className="block text-sm font-semibold text-foreground mb-2">
-            エアコン台数：<span className="text-blue-600 text-lg">{acCount}</span> 台
+            エアコン台数：<span className="text-brand-600 text-lg">{acCount}</span> 台
           </label>
           <input
             type="range" min={1} max={500} value={acCount}
             onChange={(e) => handleAcCountChange(Number(e.target.value))}
-            className="w-full accent-blue-600 cursor-pointer"
+            className="w-full accent-brand-600 cursor-pointer"
           />
           <div className="flex justify-between text-xs text-muted-foreground mt-1">
             <span>1台</span><span>500台</span>
@@ -61,7 +61,7 @@ export default function ContinewmCalculator() {
             <input
               type="number" min={0} value={annualKwh}
               onChange={(e) => setAnnualKwh(Number(e.target.value))}
-              className="flex-1 border border-border/60 rounded-md px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
+              className="flex-1 border border-border/60 rounded-md px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-400"
             />
             <span className="text-sm text-muted-foreground shrink-0">kWh</span>
           </div>
@@ -75,7 +75,7 @@ export default function ContinewmCalculator() {
             <input
               type="number" min={0} step="0.01" value={unitPrice}
               onChange={(e) => setUnitPrice(Number(e.target.value))}
-              className="flex-1 border border-border/60 rounded-md px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
+              className="flex-1 border border-border/60 rounded-md px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-400"
             />
             <span className="text-sm text-muted-foreground shrink-0">円/kWh</span>
           </div>
@@ -84,12 +84,12 @@ export default function ContinewmCalculator() {
         {/* 空調電力比率 */}
         <div>
           <label className="block text-sm font-semibold text-foreground mb-2">
-            空調電力比率：<span className="text-blue-600">{acRatio}</span>%
+            空調電力比率：<span className="text-brand-600">{acRatio}</span>%
           </label>
           <input
             type="range" min={1} max={100} value={acRatio}
             onChange={(e) => setAcRatio(Number(e.target.value))}
-            className="w-full accent-blue-600 cursor-pointer"
+            className="w-full accent-brand-600 cursor-pointer"
           />
           <div className="flex justify-between text-xs text-muted-foreground mt-1">
             <span>1%</span><span>100%</span>
@@ -99,12 +99,12 @@ export default function ContinewmCalculator() {
         {/* 節電率 */}
         <div>
           <label className="block text-sm font-semibold text-foreground mb-2">
-            節電率：<span className="text-blue-600">{savingRate}</span>%
+            節電率：<span className="text-brand-600">{savingRate}</span>%
           </label>
           <input
             type="range" min={1} max={15} value={savingRate}
             onChange={(e) => setSavingRate(Number(e.target.value))}
-            className="w-full accent-blue-600 cursor-pointer"
+            className="w-full accent-brand-600 cursor-pointer"
           />
           <div className="flex justify-between text-xs text-muted-foreground mt-1">
             <span>1%</span><span>15%</span>
@@ -121,7 +121,7 @@ export default function ContinewmCalculator() {
             <input
               type="number" min={0} value={demandKw} placeholder="例：100"
               onChange={(e) => setDemandKw(e.target.value)}
-              className="flex-1 border border-border/60 rounded-md px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
+              className="flex-1 border border-border/60 rounded-md px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-400"
             />
             <span className="text-sm text-muted-foreground shrink-0">kW</span>
           </div>
@@ -131,35 +131,35 @@ export default function ContinewmCalculator() {
 
       {/* Results */}
       <div className={`grid gap-4 mb-6 ${hasDemand ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1 sm:grid-cols-2"}`}>
-        <div className="bg-white rounded-xl p-5 border border-blue-200 text-center">
+        <div className="bg-white rounded-xl p-5 border border-brand-200 text-center">
           <p className="text-sm text-muted-foreground mb-1">年間節電額</p>
-          <p className="text-3xl font-bold text-blue-600">{annualSaving.toLocaleString()}</p>
+          <p className="text-3xl font-bold text-brand-600">{annualSaving.toLocaleString()}</p>
           <p className="text-sm font-medium text-foreground mt-0.5">円/年</p>
           <p className="text-xs text-muted-foreground mt-1">節電量：{Math.round(savedKwh).toLocaleString()} kWh</p>
         </div>
 
-        <div className="bg-white rounded-xl p-5 border border-emerald-200 text-center">
+        <div className="bg-white rounded-xl p-5 border border-brand-200 text-center">
           <p className="text-sm text-muted-foreground mb-1">年間CO₂削減量</p>
-          <p className="text-3xl font-bold text-emerald-600">{co2Reduction.toLocaleString()}</p>
+          <p className="text-3xl font-bold text-brand-600">{co2Reduction.toLocaleString()}</p>
           <p className="text-sm font-medium text-foreground mt-0.5">kg-CO₂/年</p>
           <p className="text-xs text-muted-foreground mt-1">ESGスコープ2に計上可能</p>
         </div>
 
         {demandSaving !== null && (
-          <div className="bg-white rounded-xl p-5 border border-amber-200 text-center">
+          <div className="bg-white rounded-xl p-5 border border-brand-200 text-center">
             <p className="text-sm text-muted-foreground mb-1">デマンド削減額</p>
-            <p className="text-3xl font-bold text-amber-600">{demandSaving.toLocaleString()}</p>
+            <p className="text-3xl font-bold text-brand-600">{demandSaving.toLocaleString()}</p>
             <p className="text-sm font-medium text-foreground mt-0.5">円/年</p>
             <p className="text-xs text-muted-foreground mt-1">※1,500円/kW/月で試算</p>
           </div>
         )}
 
-        <div className={`bg-blue-600 rounded-xl p-5 text-center ${hasDemand ? "" : "sm:col-span-2 md:col-span-1 md:col-start-1"}`}>
-          <p className="text-sm text-blue-200 mb-1">合計削減額</p>
+        <div className={`bg-brand-600 rounded-xl p-5 text-center ${hasDemand ? "" : "sm:col-span-2 md:col-span-1 md:col-start-1"}`}>
+          <p className="text-sm text-brand-200 mb-1">合計削減額</p>
           <p className="text-3xl font-bold text-white">{totalSaving.toLocaleString()}</p>
-          <p className="text-sm font-semibold text-blue-100 mt-0.5">円/年</p>
+          <p className="text-sm font-semibold text-brand-100 mt-0.5">円/年</p>
           {hasDemand && (
-            <p className="text-xs text-blue-200 mt-1">節電額＋デマンド削減額</p>
+            <p className="text-xs text-brand-200 mt-1">節電額＋デマンド削減額</p>
           )}
         </div>
       </div>

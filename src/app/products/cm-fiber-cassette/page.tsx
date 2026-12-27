@@ -169,13 +169,13 @@ export default function CmFiberCassettePage() {
       <div>
         {/* Hero */}
         <section className="relative py-24 md:py-32 overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-teal-50 via-background to-teal-50/30" />
-          <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-teal-100/50 blur-3xl" />
+          <div className="absolute inset-0 bg-gradient-to-br from-brand-50 via-background to-brand-50/30" />
+          <div className="absolute top-10 right-0 w-[500px] h-[500px] rounded-full bg-brand-100/50 blur-3xl" />
           <div className="container relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <MotionDiv initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
               <div className="flex flex-wrap items-center gap-2 mb-6">
                 {["ノンケミカル", "動力源不要", "日本製", "再利用可能"].map((badge) => (
-                  <span key={badge} className="inline-block px-3 py-1.5 rounded-full bg-teal-100 text-teal-700 text-sm font-medium">
+                  <span key={badge} className="inline-block px-3 py-1.5 rounded-full bg-brand-100 text-brand-700 text-sm font-medium">
                     {badge}
                   </span>
                 ))}
@@ -183,14 +183,14 @@ export default function CmFiberCassettePage() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-3">
                 CM Fiber Cassette
               </h1>
-              <p className="text-lg font-semibold text-teal-700 mb-4">冷水チラー設備用ノンケミカル洗浄カセット</p>
+              <p className="text-lg font-semibold text-brand-700 mb-4">冷水チラー設備用ノンケミカル洗浄カセット</p>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl mb-8">
                 循環水に置くだけ。スケール・藻類・細菌類をノンケミカルで除去。
                 電気工事も薬剤もいらない、環境に配慮した水質管理の方法です。
               </p>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center bg-teal-600 hover:bg-teal-700 text-white px-8 h-12 text-base font-medium rounded-md transition-colors no-underline"
+                className="inline-flex items-center justify-center bg-brand-600 hover:bg-brand-700 text-white px-8 h-12 text-base font-medium rounded-md transition-colors no-underline"
               >
                 お問い合わせ <ArrowRight className="ml-2 w-4 h-4" />
               </Link>
@@ -207,7 +207,7 @@ export default function CmFiberCassettePage() {
         <section className="py-24 bg-white">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Overview</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Overview</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品概要</h2>
             </MotionDiv>
             {/* 資料より */}
@@ -234,7 +234,7 @@ export default function CmFiberCassettePage() {
                     "水量1L：CMF1g が設置量の目安",
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-3 text-sm text-muted-foreground">
-                      <CheckCircle className="w-5 h-5 text-teal-500 shrink-0 mt-0.5" />
+                      <CheckCircle className="w-5 h-5 text-brand-500 shrink-0 mt-0.5" />
                       {item}
                     </li>
                   ))}
@@ -242,7 +242,7 @@ export default function CmFiberCassettePage() {
               </MotionDiv>
 
               <MotionDiv initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-                <div className="bg-teal-50 border border-teal-200 rounded-xl p-6 space-y-4">
+                <div className="bg-brand-50 border border-brand-200 rounded-xl p-6 space-y-4">
                   <h3 className="font-bold text-foreground text-base mb-4">製品情報</h3>
                   {[
                     { label: "特許番号",     value: "第7738284号" },
@@ -251,7 +251,7 @@ export default function CmFiberCassettePage() {
                     { label: "販売代理店",   value: "ELSソリューションズ株式会社" },
                     { label: "原産国",       value: "日本" },
                   ].map((row, i) => (
-                    <div key={i} className="flex justify-between items-start gap-4 text-sm border-b border-teal-100 pb-3 last:border-0 last:pb-0">
+                    <div key={i} className="flex justify-between items-start gap-4 text-sm border-b border-brand-100 pb-3 last:border-0 last:pb-0">
                       <span className="font-semibold text-foreground shrink-0">{row.label}</span>
                       <span className="text-muted-foreground text-right">{row.value}</span>
                     </div>
@@ -266,7 +266,7 @@ export default function CmFiberCassettePage() {
         <section className="py-24 bg-secondary/30">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Features</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Features</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">環境負荷を抑える4つの特長</h2>
             </MotionDiv>
 
@@ -279,9 +279,9 @@ export default function CmFiberCassettePage() {
             >
               {features.map((f, i) => (
                 <MotionDiv key={i} variants={fadeInUp}>
-                  <div className="bg-white hover:bg-teal-50/50 transition-colors h-full rounded-xl p-6 border border-border/30 shadow-sm">
-                    <div className="w-12 h-12 rounded-lg bg-teal-100 flex items-center justify-center mb-5">
-                      <f.icon className="w-6 h-6 text-teal-600" />
+                  <div className="bg-white hover:bg-brand-50/50 transition-colors h-full rounded-xl p-6 border border-border/30 shadow-sm">
+                    <div className="w-12 h-12 rounded-lg bg-brand-100 flex items-center justify-center mb-5">
+                      <f.icon className="w-6 h-6 text-brand-600" />
                     </div>
                     <h3 className="text-base font-bold text-foreground mb-2">{f.title}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{f.description}</p>
@@ -296,7 +296,7 @@ export default function CmFiberCassettePage() {
         <section className="py-24 bg-white">
           <div className="container">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Specifications</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Specifications</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">製品規格</h2>
             </MotionDiv>
 
@@ -306,13 +306,13 @@ export default function CmFiberCassettePage() {
                 {[
                   {
                     name: "CMFC-S",
-                    color: "bg-teal-600",
+                    color: "bg-brand-600",
                     role: "スケール・サビ等の析出による除去",
                     desc: "スケール・サビ・析出物をCMFに吸着させ、設備や配管を保護します。",
                   },
                   {
                     name: "CMFC-A",
-                    color: "bg-teal-700",
+                    color: "bg-brand-700",
                     role: "藻類および細菌類の制菌",
                     desc: "藻類・細菌類の繁殖を抑制し、水質の清潔さを維持します。",
                   },
@@ -331,8 +331,8 @@ export default function CmFiberCassettePage() {
 
               {/* 共通仕様 */}
               <div className="max-w-3xl mx-auto border border-border/50 shadow-lg rounded-xl overflow-hidden">
-                <div className="bg-teal-50 px-6 py-3 border-b border-teal-200">
-                  <p className="text-sm font-semibold text-teal-700 uppercase tracking-wider">共通仕様（CMFC-S / CMFC-A）</p>
+                <div className="bg-brand-50 px-6 py-3 border-b border-brand-200">
+                  <p className="text-sm font-semibold text-brand-700 uppercase tracking-wider">共通仕様（CMFC-S / CMFC-A）</p>
                 </div>
                 <table className="w-full">
                   <tbody>
@@ -353,7 +353,7 @@ export default function CmFiberCassettePage() {
         <section className="py-24 bg-secondary/30">
           <div className="container max-w-4xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Installation</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Installation</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">設置方法</h2>
             </MotionDiv>
             {/* 資料より */}
@@ -368,9 +368,9 @@ export default function CmFiberCassettePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <MotionDiv initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-                <div className="bg-white rounded-xl border border-teal-200 p-6 h-full">
+                <div className="bg-white rounded-xl border border-brand-200 p-6 h-full">
                   <h3 className="font-bold text-foreground mb-4 flex items-center gap-2">
-                    <Droplets className="w-5 h-5 text-teal-600" />
+                    <Droplets className="w-5 h-5 text-brand-600" />
                     水量の目安
                   </h3>
                   <div className="space-y-3">
@@ -379,10 +379,10 @@ export default function CmFiberCassettePage() {
                       { water: "水量 200L", cmf: "1カセット（200g）" },
                       { water: "水量 600L", cmf: "3カセット（600g）" },
                     ].map((row, i) => (
-                      <div key={i} className="flex items-center justify-between bg-teal-50 rounded-lg px-4 py-3 text-sm">
+                      <div key={i} className="flex items-center justify-between bg-brand-50 rounded-lg px-4 py-3 text-sm">
                         <span className="font-semibold text-foreground">{row.water}</span>
-                        <ArrowRight className="w-4 h-4 text-teal-400 shrink-0" />
-                        <span className="text-teal-700 font-medium">{row.cmf}</span>
+                        <ArrowRight className="w-4 h-4 text-brand-400 shrink-0" />
+                        <span className="text-brand-700 font-medium">{row.cmf}</span>
                       </div>
                     ))}
                   </div>
@@ -390,9 +390,9 @@ export default function CmFiberCassettePage() {
               </MotionDiv>
 
               <MotionDiv initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-                <div className="bg-white rounded-xl border border-teal-200 p-6 h-full">
+                <div className="bg-white rounded-xl border border-brand-200 p-6 h-full">
                   <h3 className="font-bold text-foreground mb-4 flex items-center gap-2">
-                    <Wrench className="w-5 h-5 text-teal-600" />
+                    <Wrench className="w-5 h-5 text-brand-600" />
                     設置手順
                   </h3>
                   <ol className="space-y-3">
@@ -402,7 +402,7 @@ export default function CmFiberCassettePage() {
                       "設置完了。効果は設置直後から発揮されます",
                     ].map((step, i) => (
                       <li key={i} className="flex items-start gap-3 text-sm text-muted-foreground">
-                        <span className="w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                           {i + 1}
                         </span>
                         {step}
@@ -419,7 +419,7 @@ export default function CmFiberCassettePage() {
         <section className="py-24 bg-white">
           <div className="container max-w-4xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">Maintenance</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">Maintenance</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-2">メンテナンス</h2>
               <p className="text-muted-foreground">2〜3ヶ月に一度実施することで最大1年間ご利用いただけます。</p>
             </MotionDiv>
@@ -446,15 +446,15 @@ export default function CmFiberCassettePage() {
                 { step: "Step 3", title: "脱水・再設置", desc: "洗浄後のCMFの水を絞り、軽く脱水してから設備に再設置する。", icon: CheckCircle },
               ].map((s, i) => (
                 <MotionDiv key={i} variants={fadeInUp}>
-                  <div className="relative bg-teal-50 border border-teal-200 rounded-xl p-6 h-full">
-                    <span className="text-xs font-bold text-teal-500 tracking-widest uppercase">{s.step}</span>
-                    <div className="w-10 h-10 rounded-lg bg-teal-600 flex items-center justify-center my-3">
+                  <div className="relative bg-brand-50 border border-brand-200 rounded-xl p-6 h-full">
+                    <span className="text-xs font-bold text-brand-500 tracking-widest uppercase">{s.step}</span>
+                    <div className="w-10 h-10 rounded-lg bg-brand-600 flex items-center justify-center my-3">
                       <s.icon className="w-5 h-5 text-white" />
                     </div>
                     <h3 className="text-base font-bold text-foreground mb-2">{s.title}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
                     {i < 2 && (
-                      <ArrowRight className="absolute -right-3 top-1/2 -translate-y-1/2 w-6 h-6 text-teal-400 hidden md:block" />
+                      <ArrowRight className="absolute -right-3 top-1/2 -translate-y-1/2 w-6 h-6 text-brand-400 hidden md:block" />
                     )}
                   </div>
                 </MotionDiv>
@@ -464,12 +464,12 @@ export default function CmFiberCassettePage() {
         </section>
 
         {/* 導入事例 */}
-        <section className="py-24 bg-teal-600 text-white relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-teal-600 via-teal-700 to-teal-800" />
+        <section className="py-24 bg-brand-600 text-white relative overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
           <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full bg-white/5 blur-3xl" />
           <div className="container relative z-10">
             <MotionDiv className="text-center mb-14" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-200 mb-3">Case Studies</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-200 mb-3">Case Studies</p>
               <h2 className="text-3xl md:text-4xl font-bold">導入事例</h2>
             </MotionDiv>
             {/* 資料より */}
@@ -478,22 +478,22 @@ export default function CmFiberCassettePage() {
                 <a href="/images/slides/cmf-p5.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
                   <img src="/images/slides/cmf-p5.jpg" alt="導入事例I プラスチック製品製造工場のBefore/After" width={1600} height={900} loading="lazy" className="w-full h-auto" />
                 </a>
-                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例I：プラスチック製品製造工場</figcaption>
+                <figcaption className="text-xs text-brand-100 mt-2 text-center">事例I：プラスチック製品製造工場</figcaption>
               </figure><figure>
                 <a href="/images/slides/cmf-p6.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
                   <img src="/images/slides/cmf-p6.jpg" alt="導入事例II 自動車工場のBefore/After" width={1600} height={900} loading="lazy" className="w-full h-auto" />
                 </a>
-                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例II：自動車工場</figcaption>
+                <figcaption className="text-xs text-brand-100 mt-2 text-center">事例II：自動車工場</figcaption>
               </figure><figure>
                 <a href="/images/slides/cmf-p7.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
                   <img src="/images/slides/cmf-p7.jpg" alt="導入事例III 機械製造工場のBefore/After" width={1600} height={900} loading="lazy" className="w-full h-auto" />
                 </a>
-                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例III：機械製造工場</figcaption>
+                <figcaption className="text-xs text-brand-100 mt-2 text-center">事例III：機械製造工場</figcaption>
               </figure><figure>
                 <a href="/images/slides/cmf-p8.jpg" target="_blank" rel="noopener" className="block rounded-xl overflow-hidden border border-border/50 shadow-sm hover:shadow-md transition-shadow bg-white">
                   <img src="/images/slides/cmf-p8.jpg" alt="導入事例IV 電子部品工場のBefore/Afterと水質データ" width={1600} height={900} loading="lazy" className="w-full h-auto" />
                 </a>
-                <figcaption className="text-xs text-teal-100 mt-2 text-center">事例IV：電子部品工場</figcaption>
+                <figcaption className="text-xs text-brand-100 mt-2 text-center">事例IV：電子部品工場</figcaption>
               </figure>
             </div>
 
@@ -508,15 +508,15 @@ export default function CmFiberCassettePage() {
                 <MotionDiv key={i} variants={fadeInUp}>
                   <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 h-full flex flex-col">
                     <div className="flex items-center gap-2 mb-4">
-                      <Factory className="w-4 h-4 text-teal-300 shrink-0" />
+                      <Factory className="w-4 h-4 text-brand-300 shrink-0" />
                       <span className="text-sm font-semibold text-white">{c.industry}</span>
                     </div>
                     <div className="mb-3">
-                      <p className="text-xs font-semibold text-teal-300 uppercase tracking-wider mb-1">課題</p>
+                      <p className="text-xs font-semibold text-brand-300 uppercase tracking-wider mb-1">課題</p>
                       <p className="text-sm text-white/80 leading-relaxed">{c.problem}</p>
                     </div>
                     <div className="mt-auto pt-3 border-t border-white/20">
-                      <p className="text-xs font-semibold text-teal-300 uppercase tracking-wider mb-1">
+                      <p className="text-xs font-semibold text-brand-300 uppercase tracking-wider mb-1">
                         効果（{c.days}）
                       </p>
                       <p className="text-sm text-white leading-relaxed">{c.result}</p>
@@ -532,7 +532,7 @@ export default function CmFiberCassettePage() {
         <section className="py-24 bg-white">
           <div className="container max-w-3xl">
             <MotionDiv className="section-heading" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <p className="text-sm font-medium tracking-[0.3em] uppercase text-teal-600 mb-3">FAQ</p>
+              <p className="text-sm font-medium tracking-[0.3em] uppercase text-brand-600 mb-3">FAQ</p>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">よくある質問</h2>
             </MotionDiv>
 
@@ -540,14 +540,14 @@ export default function CmFiberCassettePage() {
               <div className="divide-y divide-border/50 border border-border/50 rounded-xl overflow-hidden">
                 {faqItems.map((item, i) => (
                   <details key={i} className="group bg-white">
-                    <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none hover:bg-teal-50/50 transition-colors">
+                    <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none hover:bg-brand-50/50 transition-colors">
                       <span className="font-semibold text-foreground text-sm md:text-base">
                         Q{i + 1}. {item.q}
                       </span>
-                      <ChevronDown className="w-5 h-5 text-teal-600 shrink-0 group-open:rotate-180 transition-transform duration-200" />
+                      <ChevronDown className="w-5 h-5 text-brand-600 shrink-0 group-open:rotate-180 transition-transform duration-200" />
                     </summary>
                     <div className="px-6 pb-5 pt-1">
-                      <p className="text-sm text-muted-foreground leading-relaxed border-l-2 border-teal-300 pl-4">
+                      <p className="text-sm text-muted-foreground leading-relaxed border-l-2 border-brand-300 pl-4">
                         {item.a}
                       </p>
                     </div>
@@ -570,10 +570,10 @@ export default function CmFiberCassettePage() {
                 サンプルのご提供・お見積もりも承っております。
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-teal-50 text-teal-700 border border-teal-600 px-10 h-12 text-base font-semibold rounded-md no-underline">
+                <Link href="/contact" className="inline-flex items-center justify-center bg-white hover:bg-brand-50 text-brand-700 border border-brand-600 px-10 h-12 text-base font-semibold rounded-md no-underline">
                   資料請求はこちら
                 </Link>
-                <Link href="/contact" className="inline-flex items-center justify-center bg-teal-600 hover:bg-teal-700 text-white px-10 h-12 text-base font-medium rounded-md transition-colors no-underline">
+                <Link href="/contact" className="inline-flex items-center justify-center bg-brand-600 hover:bg-brand-700 text-white px-10 h-12 text-base font-medium rounded-md transition-colors no-underline">
                   お問い合わせ <ArrowRight className="ml-2 w-4 h-4" />
                 </Link>
               </div>

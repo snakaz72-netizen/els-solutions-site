@@ -146,13 +146,13 @@ export default function Home() {
             {/* RECOPALLET */}
             <MotionDiv variants={fadeInUp}>
               <div className="overflow-hidden border border-border/50 shadow-lg hover:shadow-xl transition-all h-full rounded-lg flex flex-col">
-                <div className="h-44 bg-gradient-to-br from-slate-50 to-emerald-50 flex items-center justify-center p-4">
+                <div className="h-44 bg-gradient-to-br from-secondary to-brand-50 flex items-center justify-center p-4">
                   <img src="/images/recopallet.jpg" alt="RECO PALLET" width={1226} height={767} className="max-h-full w-auto object-contain rounded-md" />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-medium">環境配慮型パレット</span>
-                    <span className="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-600 text-xs font-medium">ESG スコープ3</span>
+                    <span className="px-2.5 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-medium">環境配慮型パレット</span>
+                    <span className="px-2.5 py-1 rounded-full bg-brand-50 border border-brand-200 text-brand-600 text-xs font-medium">ESG スコープ3</span>
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">RECO PALLET</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
@@ -172,7 +172,7 @@ export default function Home() {
                       <p className="text-xs text-muted-foreground">天然素材</p>
                     </div>
                   </div>
-                  <Link href="/products/recopallet" className="flex items-center justify-center w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
+                  <Link href="/products/recopallet" className="flex items-center justify-center w-full bg-brand-600 hover:bg-brand-700 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
                     詳しく見る <ArrowRight className="ml-2 w-4 h-4" />
                   </Link>
                 </div>
@@ -182,13 +182,13 @@ export default function Home() {
             {/* CONTINEWM */}
             <MotionDiv variants={fadeInUp}>
               <div className="overflow-hidden border border-border/50 shadow-lg hover:shadow-xl transition-all h-full rounded-lg flex flex-col">
-                <div className="h-44 bg-gradient-to-br from-slate-50 to-blue-50 flex items-center justify-center p-4">
+                <div className="h-44 bg-gradient-to-br from-secondary to-brand-50 flex items-center justify-center p-4">
                   <img src="/images/continewm.jpg" alt="CONTINEWM" width={1014} height={960} className="max-h-full w-auto object-contain rounded-md" />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">省エネシート</span>
-                    <span className="px-2.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-xs font-medium">ESG スコープ2</span>
+                    <span className="px-2.5 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-medium">省エネシート</span>
+                    <span className="px-2.5 py-1 rounded-full bg-brand-50 border border-brand-200 text-brand-600 text-xs font-medium">ESG スコープ2</span>
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">CONTINEWM</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
@@ -218,13 +218,13 @@ export default function Home() {
             {/* CM Fiber Cassette */}
             <MotionDiv variants={fadeInUp}>
               <div className="overflow-hidden border border-border/50 shadow-lg hover:shadow-xl transition-all h-full rounded-lg flex flex-col">
-                <div className="h-44 bg-gradient-to-br from-slate-50 to-teal-50 flex items-center justify-center p-4">
+                <div className="h-44 bg-gradient-to-br from-secondary to-brand-50 flex items-center justify-center p-4">
                   <img src="/images/cm-fiber-cassette.jpg" alt="CM Fiber Cassette" width={1233} height={670} className="max-h-full w-auto object-contain rounded-md" />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="px-2.5 py-1 rounded-full bg-teal-100 text-teal-700 text-xs font-medium">冷水チラー用</span>
-                    <span className="px-2.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-600 text-xs font-medium">ノンケミカル</span>
+                    <span className="px-2.5 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-medium">冷水チラー用</span>
+                    <span className="px-2.5 py-1 rounded-full bg-brand-50 border border-brand-200 text-brand-600 text-xs font-medium">ノンケミカル</span>
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">CM Fiber Cassette</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
@@ -240,7 +240,7 @@ export default function Home() {
                       <p className="text-xs text-muted-foreground">簡単設置</p>
                     </div>
                   </div>
-                  <Link href="/products/cm-fiber-cassette" className="flex items-center justify-center w-full bg-teal-600 hover:bg-teal-700 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
+                  <Link href="/products/cm-fiber-cassette" className="flex items-center justify-center w-full bg-brand-600 hover:bg-brand-700 text-white py-3 rounded-md font-medium transition-colors no-underline text-sm">
                     詳しく見る <ArrowRight className="ml-2 w-4 h-4" />
                   </Link>
                 </div>
@@ -327,7 +327,7 @@ export default function Home() {
 
       {/* CTA Section */}
       <section className="py-24 bg-primary relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-primary/80" />
+        <div className="absolute inset-0 bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800" />
         <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-white/5 blur-3xl" />
         <div className="container relative z-10 text-center">
           <MotionDiv initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
